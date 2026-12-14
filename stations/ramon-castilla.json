@@ -1,0 +1,133 @@
+{
+  "stop": "ramon-castilla",
+  "name": "RAMÓN CASTILLA",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "LECHUCERO",
+      "directionId": "lechucero-naranjal-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "56 23:30-04:00+1"
+      ],
+      "nextStops": [
+        "jiron-de-la-union",
+        "canada",
+        "angamos",
+        "ricardo-palma",
+        "balta",
+        "bulevar",
+        "matellini"
+      ]
+    },
+    {
+      "service": "LECHUCERO",
+      "directionId": "lechucero-matellini-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "56 23:30-04:00+1"
+      ],
+      "nextStops": [
+        "uni",
+        "tomas-valle",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:35-23:00",
+        "7 05:35-22:00"
+      ],
+      "nextStops": [
+        "caqueta",
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-ramon-castilla-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central",
+        "estadio-nacional",
+        "mexico",
+        "canada",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "comunidad-andina-aramburu",
+        "domingo-orue",
+        "angamos",
+        "ricardo-palma",
+        "benavides",
+        "28-de-julio",
+        "plaza-de-flores",
+        "balta",
+        "bulevar",
+        "estadio-union",
+        "escuela-militar",
+        "fernando-teran",
+        "rosario-de-villa",
+        "matellini"
+      ]
+    },
+    {
+      "service": "EXPRESO 10",
+      "directionId": "expreso-10-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-09:00"
+      ],
+      "nextStops": [
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "lechucero-naranjal-to-matellini",
+    "lechucero-matellini-to-naranjal",
+    "regular-a-naranjal-to-central",
+    "regular-a-central-to-naranjal",
+    "regular-c-matellini-to-ramon-castilla",
+    "expreso-10-naranjal-to-central"
+  ]
+}

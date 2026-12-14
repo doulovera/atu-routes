@@ -1,0 +1,25 @@
+{
+  "stop": "isla-espanola",
+  "name": "Isla Española",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "CEDROS DE VILLA (AS-02)",
+      "directionId": "feeder-cedros-de-villa-as-02-isla-espanola-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "matellini"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-cedros-de-villa-as-02-matellini-to-isla-espanola"
+  ]
+}

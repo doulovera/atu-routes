@@ -1,0 +1,50 @@
+{
+  "stop": "kiosko",
+  "name": "Kiosko",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "TRAPICHE (AN-10)",
+      "directionId": "feeder-trapiche-an-10-pattern-1-universidad-to-peycar",
+      "toward": "Peycar",
+      "hours": [
+        "12345 06:00-08:30",
+        "12345 17:00-00:00+1"
+      ],
+      "nextStops": [
+        "trapiche-los-incas",
+        "alameda-el-pinar",
+        "oficina",
+        "san-felipe",
+        "remanso",
+        "peycar"
+      ]
+    },
+    {
+      "service": "TRAPICHE (AN-10)",
+      "directionId": "feeder-trapiche-an-10-pattern-2-peycar-to-universidad",
+      "toward": "UNIVERSIDAD",
+      "hours": [
+        "12345 05:00-09:00"
+      ],
+      "nextStops": [
+        "el-pinar",
+        "botica",
+        "el-alamo",
+        "segunda-de-pro",
+        "la-amistad",
+        "plaza-vea",
+        "yanbal",
+        "villasol",
+        "universidad"
+      ],
+      "scheduleNote": "ATU prints 5:45 p.m. to 11:30 a.m. for the evening interval. Omitted pending clarification."
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-trapiche-an-10-pattern-1-universidad-to-peycar",
+    "feeder-trapiche-an-10-pattern-2-peycar-to-universidad"
+  ]
+}

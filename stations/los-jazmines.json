@@ -1,0 +1,132 @@
+{
+  "stop": "los-jazmines",
+  "name": "LOS JAZMINES",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "ramon-castilla",
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:35-23:00",
+        "7 05:35-22:00"
+      ],
+      "nextStops": [
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal",
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:30"
+      ],
+      "nextStops": [
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:35-11:00"
+      ],
+      "nextStops": [
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "regular-a-naranjal-to-central",
+    "regular-a-central-to-naranjal",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo",
+    "regular-d-naranjal-to-central",
+    "regular-d-central-to-naranjal"
+  ]
+}

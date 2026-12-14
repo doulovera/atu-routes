@@ -1,0 +1,100 @@
+{
+  "stop": "los-incas",
+  "name": "LOS INCAS",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-los-incas-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:00"
+      ],
+      "nextStops": [
+        "andres-belaunde",
+        "22-de-agosto",
+        "las-vegas",
+        "universidad",
+        "pacifico",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 13",
+      "directionId": "expreso-13-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 05:50-10:00"
+      ],
+      "nextStops": [
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "andres-belaunde",
+        "22-de-agosto",
+        "las-vegas",
+        "universidad",
+        "naranjal",
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "COLLIQUE (AN-04)",
+      "directionId": "feeder-collique-an-04-los-incas-to-paradero-rio-seco",
+      "toward": "Paradero Río Seco",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "paradero-rio-seco"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-11-central-to-los-incas",
+    "expreso-13-central-to-chimpu-ocllo",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo",
+    "feeder-collique-an-04-paradero-rio-seco-to-los-incas"
+  ]
+}

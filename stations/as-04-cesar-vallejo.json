@@ -1,0 +1,55 @@
+{
+  "stop": "as-04-cesar-vallejo",
+  "name": "César Vallejo",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "VILLA EL SALVADOR (AS-04)",
+      "directionId": "feeder-villa-el-salvador-as-04-matellini-to-as-04-parque-zonal-huascar",
+      "toward": "Parque Zonal Huáscar",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "as-04-jose-carlos-mariategui",
+        "as-04-200-millas",
+        "as-04-parque-zonal-huascar"
+      ],
+      "stopWindows": {}
+    },
+    {
+      "service": "VILLA EL SALVADOR (AS-04)",
+      "directionId": "feeder-villa-el-salvador-as-04-as-04-parque-zonal-huascar-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "as-04-velasco-alvarado",
+        "as-04-alamos",
+        "as-04-micaela-bastidas",
+        "as-04-pastor-sevilla",
+        "as-04-villa-panamericana",
+        "as-04-almacenes",
+        "as-04-panamericana-sur",
+        "as-04-santa-rosa",
+        "as-04-pantanos-de-villa",
+        "as-04-lavalle",
+        "matellini"
+      ],
+      "stopWindows": {
+        "as-04-pantanos-de-villa": [
+          "1234567 05:30-19:00"
+        ]
+      }
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-villa-el-salvador-as-04-matellini-to-as-04-parque-zonal-huascar",
+    "feeder-villa-el-salvador-as-04-as-04-parque-zonal-huascar-to-matellini"
+  ]
+}

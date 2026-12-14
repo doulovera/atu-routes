@@ -1,0 +1,253 @@
+{
+  "stop": "canaval-y-moreyra",
+  "name": "CANAVAL Y MOREYRA",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 9",
+      "directionId": "expreso-9-plaza-de-flores-to-uni",
+      "toward": "UNI",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "espana",
+        "central",
+        "caqueta",
+        "uni"
+      ]
+    },
+    {
+      "service": "EXPRESO 9",
+      "directionId": "expreso-9-uni-to-benavides",
+      "toward": "BENAVIDES",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "angamos",
+        "benavides"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-ramon-castilla-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "comunidad-andina-aramburu",
+        "domingo-orue",
+        "angamos",
+        "ricardo-palma",
+        "benavides",
+        "28-de-julio",
+        "plaza-de-flores",
+        "balta",
+        "bulevar",
+        "estadio-union",
+        "escuela-militar",
+        "fernando-teran",
+        "rosario-de-villa",
+        "matellini"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-matellini-to-ramon-castilla",
+      "toward": "RAMÓN CASTILLA",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "canada",
+        "mexico",
+        "estadio-nacional",
+        "central",
+        "colmena",
+        "jiron-de-la-union",
+        "tacna",
+        "ramon-castilla"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO",
+      "directionId": "super-expreso-naranjal-to-28-de-julio",
+      "toward": "28 DE JULIO",
+      "hours": [
+        "12345 05:30-09:00",
+        "6 06:00-09:00"
+      ],
+      "nextStops": [
+        "comunidad-andina-aramburu",
+        "angamos",
+        "benavides",
+        "28-de-julio"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO",
+      "directionId": "super-expreso-comunidad-andina-aramburu-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 17:00-21:00"
+      ],
+      "nextStops": [
+        "naranjal"
+      ]
+    },
+    {
+      "service": "EXPRESO 1",
+      "directionId": "expreso-1-central-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "12345 05:30-21:00",
+        "67 06:30-21:00"
+      ],
+      "nextStops": [
+        "angamos",
+        "28-de-julio",
+        "balta",
+        "estadio-union",
+        "fernando-teran",
+        "matellini"
+      ]
+    },
+    {
+      "service": "EXPRESO 1",
+      "directionId": "expreso-1-matellini-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-21:00",
+        "67 06:00-21:00"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "estadio-nacional",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 12",
+      "directionId": "expreso-12-central-to-benavides",
+      "toward": "BENAVIDES",
+      "hours": [
+        "12345 05:45-10:00"
+      ],
+      "nextStops": [
+        "angamos",
+        "benavides"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-naranjal-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "angamos",
+        "ricardo-palma",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-plaza-de-flores-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "canada",
+        "central",
+        "espana",
+        "caqueta",
+        "uni",
+        "tomas-valle",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "EXPRESO 6",
+      "directionId": "expreso-6-izaguirre-to-benavides",
+      "toward": "BENAVIDES",
+      "hours": [
+        "12345 05:30-10:00"
+      ],
+      "nextStops": [
+        "angamos",
+        "benavides"
+      ]
+    },
+    {
+      "service": "EXPRESO 7",
+      "directionId": "expreso-7-tomas-valle-to-angamos",
+      "toward": "ANGAMOS",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "angamos"
+      ]
+    },
+    {
+      "service": "EXPRESO 8",
+      "directionId": "expreso-8-izaguirre-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 17:00-20:20"
+      ],
+      "nextStops": [
+        "angamos",
+        "benavides",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "EXPRESO 8",
+      "directionId": "expreso-8-plaza-de-flores-to-izaguirre",
+      "toward": "IZAGUIRRE",
+      "hours": [
+        "12345 17:00-21:00"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "central",
+        "uni",
+        "tomas-valle",
+        "independencia",
+        "izaguirre"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-9-plaza-de-flores-to-uni",
+    "expreso-9-uni-to-benavides",
+    "regular-c-ramon-castilla-to-matellini",
+    "regular-c-matellini-to-ramon-castilla",
+    "super-expreso-naranjal-to-28-de-julio",
+    "super-expreso-comunidad-andina-aramburu-to-naranjal",
+    "expreso-1-central-to-matellini",
+    "expreso-1-matellini-to-central",
+    "expreso-12-central-to-benavides",
+    "expreso-5-naranjal-to-plaza-de-flores",
+    "expreso-5-plaza-de-flores-to-naranjal",
+    "expreso-6-izaguirre-to-benavides",
+    "expreso-7-tomas-valle-to-angamos",
+    "expreso-8-izaguirre-to-plaza-de-flores",
+    "expreso-8-plaza-de-flores-to-izaguirre"
+  ]
+}

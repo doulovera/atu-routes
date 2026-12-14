@@ -1,0 +1,23 @@
+{
+  "stop": "paradero-e",
+  "name": "Paradero E",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "AMÉRICA (AS-07)",
+      "directionId": "feeder-america-as-07-paradero-e-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "matellini"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": []
+}

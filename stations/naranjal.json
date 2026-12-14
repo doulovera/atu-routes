@@ -1,0 +1,466 @@
+{
+  "stop": "naranjal",
+  "name": "NARANJAL",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-central-to-los-incas",
+      "toward": "LOS INCAS",
+      "hours": [
+        "12345 05:45-10:00"
+      ],
+      "nextStops": [
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas"
+      ]
+    },
+    {
+      "service": "LECHUCERO",
+      "directionId": "lechucero-naranjal-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "56 23:30-04:00+1"
+      ],
+      "nextStops": [
+        "izaguirre",
+        "tomas-valle",
+        "uni",
+        "ramon-castilla",
+        "jiron-de-la-union",
+        "canada",
+        "angamos",
+        "ricardo-palma",
+        "balta",
+        "bulevar",
+        "matellini"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "ramon-castilla",
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:30"
+      ],
+      "nextStops": [
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO",
+      "directionId": "super-expreso-naranjal-to-28-de-julio",
+      "toward": "28 DE JULIO",
+      "hours": [
+        "12345 05:30-09:00",
+        "6 06:00-09:00"
+      ],
+      "nextStops": [
+        "canaval-y-moreyra",
+        "comunidad-andina-aramburu",
+        "angamos",
+        "benavides",
+        "28-de-julio"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-22-de-agosto-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-08:00"
+      ],
+      "nextStops": [
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:00",
+        "12345 16:30-20:30"
+      ],
+      "nextStops": [
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 10",
+      "directionId": "expreso-10-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-09:00"
+      ],
+      "nextStops": [
+        "caqueta",
+        "ramon-castilla",
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 2",
+      "directionId": "expreso-2-naranjal-to-28-de-julio",
+      "toward": "28 DE JULIO",
+      "hours": [
+        "12345 05:00-09:00",
+        "6 06:00-09:00"
+      ],
+      "nextStops": [
+        "canada",
+        "javier-prado",
+        "ricardo-palma",
+        "28-de-julio"
+      ]
+    },
+    {
+      "service": "EXPRESO 3",
+      "directionId": "expreso-3-naranjal-to-28-de-julio",
+      "toward": "28 DE JULIO",
+      "hours": [
+        "12345 05:30-09:00",
+        "6 06:00-09:00"
+      ],
+      "nextStops": [
+        "angamos",
+        "benavides",
+        "28-de-julio"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-naranjal-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "izaguirre",
+        "tomas-valle",
+        "uni",
+        "caqueta",
+        "espana",
+        "central",
+        "canada",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "ricardo-palma",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "COLLIQUE (AN-04)",
+      "directionId": "feeder-collique-an-04-naranjal-to-francisco-de-zela",
+      "toward": "Francisco de Zela",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 06:00-00:00+1",
+        "7 06:00-23:00"
+      ],
+      "nextStops": [
+        "francisco-de-zela"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "ANTÚNEZ DE MAYOLO (AN-17)",
+      "directionId": "feeder-antunez-de-mayolo-an-17-naranjal-to-nisperos",
+      "toward": "Nísperos",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "nisperos"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "BERTELLO (AN-14)",
+      "directionId": "feeder-bertello-an-14-naranjal-to-los-pinos",
+      "toward": "Los Pinos",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "los-pinos"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "IZAGUIRRE (AN-18)",
+      "directionId": "feeder-izaguirre-an-18-naranjal-to-santa-rosa",
+      "toward": "Santa Rosa",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "santa-rosa"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "LaEnsenada",
+      "directionId": "feeder-laensenada-naranjal-to-calle-5",
+      "toward": "Calle 5",
+      "hours": [
+        "123456 05:45-08:15"
+      ],
+      "nextStops": [
+        "calle-5"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "LOS ALISOS (AN-15)",
+      "directionId": "feeder-los-alisos-an-15-naranjal-to-avenida-c",
+      "toward": "Avenida C",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "avenida-c"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "LOS OLIVOS (AN-16)",
+      "directionId": "feeder-los-olivos-an-16-naranjal-to-calle-2",
+      "toward": "Calle 2",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "calle-2"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "NARANJAL",
+      "directionId": "feeder-naranjal-naranjal-to-paramonga",
+      "toward": "Paramonga",
+      "hours": [
+        "123456 05:00-00:00+1",
+        "7 05:00-23:00"
+      ],
+      "nextStops": [
+        "paramonga"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "PAYET (AN-05)",
+      "directionId": "feeder-payet-an-05-naranjal-to-4-de-noviembre",
+      "toward": "4 de Noviembre",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "4-de-noviembre"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "PUENTE PIEDRA (AN-12)",
+      "directionId": "feeder-puente-piedra-an-12-naranjal-to-tottus",
+      "toward": "Tottus",
+      "hours": [
+        "123456 06:00-00:00+1",
+        "7 05:45-23:00"
+      ],
+      "nextStops": [
+        "tottus"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "TAHUANTINSUYO (AN-01)",
+      "directionId": "feeder-tahuantinsuyo-an-01-naranjal-to-mascaypacha",
+      "toward": "Mascaypacha",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "mascaypacha"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "La Ensenada Expreso",
+      "directionId": "feeder-expreso-naranjal-to-comisaria",
+      "toward": "Comisaría",
+      "hours": [
+        "123456 05:45-00:00+1",
+        "7 05:45-23:00"
+      ],
+      "nextStops": [
+        "comisaria"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "La Ensenada Regular",
+      "directionId": "feeder-regular-naranjal-to-calle-5",
+      "toward": "Calle 5",
+      "hours": [
+        "123456 05:45-08:15"
+      ],
+      "nextStops": [
+        "calle-5"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "SANTO DOMINGO (AN-10)",
+      "directionId": "feeder-santo-domingo-an-10-naranjal-to-paradero-u",
+      "toward": "Paradero U",
+      "hours": [
+        "123456 05:45-00:00+1",
+        "7 05:45-23:00"
+      ],
+      "nextStops": [
+        "paradero-u"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-11-central-to-los-incas",
+    "lechucero-matellini-to-naranjal",
+    "regular-a-central-to-naranjal",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo",
+    "regular-d-central-to-naranjal",
+    "super-expreso-comunidad-andina-aramburu-to-naranjal",
+    "super-expreso-norte-22-de-agosto-to-central",
+    "super-expreso-norte-central-to-naranjal",
+    "expreso-2-ricardo-palma-to-naranjal",
+    "expreso-3-benavides-to-naranjal",
+    "expreso-5-plaza-de-flores-to-naranjal",
+    "feeder-collique-an-04-francisco-de-zela-to-naranjal",
+    "feeder-antunez-de-mayolo-an-17-nisperos-to-naranjal",
+    "feeder-bertello-an-14-los-pinos-to-naranjal",
+    "feeder-izaguirre-an-18-santa-rosa-to-naranjal",
+    "feeder-laensenada-calle-5-to-naranjal",
+    "feeder-los-alisos-an-15-avenida-c-to-naranjal",
+    "feeder-los-olivos-an-16-canta-to-naranjal",
+    "feeder-naranjal-paramonga-to-naranjal",
+    "feeder-payet-an-05-4-de-noviembre-to-naranjal",
+    "feeder-puente-piedra-an-12-tottus-to-naranjal",
+    "feeder-tahuantinsuyo-an-01-mascaypacha-to-naranjal",
+    "feeder-expreso-comisaria-to-naranjal",
+    "feeder-regular-calle-5-to-naranjal",
+    "feeder-santo-domingo-an-10-paradero-u-to-naranjal"
+  ],
+  "incompleteServices": [
+    "BELAUNDE (AN-07)",
+    "MILAGROS DE JESÚS (AN-08)",
+    "PUNO (AN-06)"
+  ]
+}

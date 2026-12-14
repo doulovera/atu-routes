@@ -1,0 +1,30 @@
+{
+  "stop": "as-08-parque-villa-alegre",
+  "name": "Parque Villa Alegre",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "LOS PRÓCERES (AS-08)",
+      "directionId": "feeder-los-proceres-as-08-as-08-d-tristan-y-moscoso-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "as-08-los-incas",
+        "as-08-centro-instruccion-pnp",
+        "as-08-los-meteoros",
+        "as-08-guardia-peruana",
+        "as-08-calango",
+        "as-08-ovalo-la-curva",
+        "matellini"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-los-proceres-as-08-as-08-d-tristan-y-moscoso-to-matellini"
+  ]
+}

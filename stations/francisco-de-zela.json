@@ -1,0 +1,26 @@
+{
+  "stop": "francisco-de-zela",
+  "name": "Francisco de Zela",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "COLLIQUE (AN-04)",
+      "directionId": "feeder-collique-an-04-francisco-de-zela-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "naranjal"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-collique-an-04-naranjal-to-francisco-de-zela"
+  ]
+}

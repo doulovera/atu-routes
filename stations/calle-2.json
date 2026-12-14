@@ -1,0 +1,11 @@
+{
+  "stop": "calle-2",
+  "name": "Calle 2",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [],
+  "arrivingDirectionIds": [
+    "feeder-los-olivos-an-16-naranjal-to-calle-2"
+  ]
+}

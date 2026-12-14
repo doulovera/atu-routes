@@ -1,0 +1,211 @@
+{
+  "stop": "caqueta",
+  "name": "CAQUETÁ",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 9",
+      "directionId": "expreso-9-plaza-de-flores-to-uni",
+      "toward": "UNI",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "uni"
+      ]
+    },
+    {
+      "service": "EXPRESO 9",
+      "directionId": "expreso-9-uni-to-benavides",
+      "toward": "BENAVIDES",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "canada",
+        "canaval-y-moreyra",
+        "angamos",
+        "benavides"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "ramon-castilla",
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:35-23:00",
+        "7 05:35-22:00"
+      ],
+      "nextStops": [
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal",
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:30"
+      ],
+      "nextStops": [
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:35-11:00"
+      ],
+      "nextStops": [
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "EXPRESO 10",
+      "directionId": "expreso-10-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-09:00"
+      ],
+      "nextStops": [
+        "ramon-castilla",
+        "tacna",
+        "jiron-de-la-union",
+        "colmena",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-naranjal-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "espana",
+        "central",
+        "canada",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "ricardo-palma",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-plaza-de-flores-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "uni",
+        "tomas-valle",
+        "izaguirre",
+        "naranjal"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-9-plaza-de-flores-to-uni",
+    "expreso-9-uni-to-benavides",
+    "regular-a-naranjal-to-central",
+    "regular-a-central-to-naranjal",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo",
+    "regular-d-naranjal-to-central",
+    "regular-d-central-to-naranjal",
+    "expreso-10-naranjal-to-central",
+    "expreso-5-naranjal-to-plaza-de-flores",
+    "expreso-5-plaza-de-flores-to-naranjal"
+  ]
+}

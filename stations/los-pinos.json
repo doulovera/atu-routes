@@ -1,0 +1,25 @@
+{
+  "stop": "los-pinos",
+  "name": "Los Pinos",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "BERTELLO (AN-14)",
+      "directionId": "feeder-bertello-an-14-los-pinos-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "naranjal"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-bertello-an-14-naranjal-to-los-pinos"
+  ]
+}

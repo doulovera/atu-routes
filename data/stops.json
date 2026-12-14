@@ -34,7 +34,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.12945,
+      "longitude": -77.02285,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -77,7 +82,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.11352,
+      "longitude": -77.02603,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -94,11 +104,18 @@
       "COMUNIDAD ANDINA / ARAMBURÚ",
       "Comunidad Andina / Aramburú",
       "Estación COMUNIDAD ANDINA / ARAMBURÚ",
-      "Terminal COMUNIDAD ANDINA / ARAMBURÚ"
+      "Terminal COMUNIDAD ANDINA / ARAMBURÚ",
+      "Aramburú",
+      "Estación Aramburú"
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.10284,
+      "longitude": -77.02734,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -119,7 +136,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.14036,
+      "longitude": -77.0178,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -141,7 +163,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.12542,
+      "longitude": -77.02411,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -162,7 +189,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.14875,
+      "longitude": -77.02018,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -183,7 +215,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.08243,
+      "longitude": -77.0266,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -204,7 +241,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.09679,
+      "longitude": -77.02509,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -225,7 +267,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.03627,
+      "longitude": -77.04367,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -246,7 +293,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.05232,
+      "longitude": -77.03289,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -267,7 +319,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.10863,
+      "longitude": -77.02648,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -288,7 +345,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.04639,
+      "longitude": -77.04275,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -309,7 +371,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.01172,
+      "longitude": -77.05284,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -330,7 +397,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.15946,
+      "longitude": -77.01895,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -351,7 +423,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.05718,
+      "longitude": -77.04181,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -372,7 +449,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.05833,
+      "longitude": -77.03589,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -393,7 +475,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.06877,
+      "longitude": -77.03209,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -414,7 +501,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.01731,
+      "longitude": -77.05156,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -435,7 +527,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -11.9987,
+      "longitude": -77.05522,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -457,7 +554,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -11.98982,
+      "longitude": -77.05706,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -478,7 +580,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.08924,
+      "longitude": -77.02367,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -563,7 +670,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.00228,
+      "longitude": -77.05477,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -585,7 +697,12 @@
     ],
     "type": "terminal",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.17935,
+      "longitude": -77.00955,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -606,7 +723,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.07689,
+      "longitude": -77.0289,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -628,7 +750,12 @@
     ],
     "type": "terminal",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -11.98286,
+      "longitude": -77.05856,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -649,7 +776,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -11.99486,
+      "longitude": -77.05602,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -670,7 +802,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.02961,
+      "longitude": -77.04423,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -692,7 +829,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.13574,
+      "longitude": -77.01886,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -713,7 +855,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.05193,
+      "longitude": -77.04227,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -735,7 +882,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.04399,
+      "longitude": -77.04151,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -757,7 +909,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.11922,
+      "longitude": -77.02586,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -778,7 +935,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.17308,
+      "longitude": -77.01508,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -820,7 +982,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.1687,
+      "longitude": -77.01859,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -842,7 +1009,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.0064,
+      "longitude": -77.054,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -862,7 +1034,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.02424,
+      "longitude": -77.04884,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -883,7 +1060,12 @@
     ],
     "type": "station",
     "parentStopId": null,
-    "location": null,
+    "location": {
+      "latitude": -12.15295,
+      "longitude": -77.01972,
+      "accuracy": "approximate",
+      "sourceId": "lima-map"
+    },
     "accessibility": {
       "wheelchair": "unknown"
     },
@@ -931,24 +1113,6 @@
     "source": {
       "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresChimpuOcllo/SanJuanDeDios/",
       "retrievedAt": "2026-07-25T06:09:17.684Z"
-    }
-  },
-  {
-    "id": "metropolitano-aramburu",
-    "name": "Estación Aramburú",
-    "shortName": "Aramburú",
-    "aliases": [
-      "Estación Aramburú"
-    ],
-    "type": "station",
-    "parentStopId": null,
-    "location": null,
-    "accessibility": {
-      "wheelchair": "unknown"
-    },
-    "source": {
-      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/SX-M.php",
-      "retrievedAt": "2026-07-25T06:09:54.837Z"
     }
   },
   {
@@ -1600,6 +1764,564 @@
     "source": {
       "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/SantoDomingo/",
       "retrievedAt": "2026-07-25T06:10:14.306Z"
+    }
+  },
+  {
+    "id": "metropolitano-trapiche-los-incas",
+    "name": "Los Incas (Trapiche)",
+    "shortName": "Los Incas (Trapiche)",
+    "aliases": [
+      "Los Incas (Trapiche)"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/Trapiche-hora-punta.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-calango",
+    "name": "Calango",
+    "shortName": "Calango",
+    "aliases": [
+      "Calango"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-guardia-peruana",
+    "name": "Guardia Peruana",
+    "shortName": "Guardia Peruana",
+    "aliases": [
+      "Guardia Peruana"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-el-sol",
+    "name": "El Sol",
+    "shortName": "El Sol",
+    "aliases": [
+      "El Sol"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-alipio-ponce",
+    "name": "Alipio Ponce",
+    "shortName": "Alipio Ponce",
+    "aliases": [
+      "Alipio Ponce"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-los-incas",
+    "name": "Los Incas",
+    "shortName": "Los Incas",
+    "aliases": [
+      "Los Incas"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-vista-alegre",
+    "name": "Vista Alegre",
+    "shortName": "Vista Alegre",
+    "aliases": [
+      "Vista Alegre"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-villa-alegre",
+    "name": "Villa Alegre",
+    "shortName": "Villa Alegre",
+    "aliases": [
+      "Villa Alegre"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-alcides-vigo",
+    "name": "Alcides Vigo",
+    "shortName": "Alcides Vigo",
+    "aliases": [
+      "Alcides Vigo"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-las-crucetas",
+    "name": "Las Crucetas",
+    "shortName": "Las Crucetas",
+    "aliases": [
+      "Las Crucetas"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-d-tristan-y-moscoso",
+    "name": "D. Tristán y Moscoso",
+    "shortName": "D. Tristán y Moscoso",
+    "aliases": [
+      "D. Tristán y Moscoso"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-parque-villa-alegre",
+    "name": "Parque Villa Alegre",
+    "shortName": "Parque Villa Alegre",
+    "aliases": [
+      "Parque Villa Alegre"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-centro-instruccion-pnp",
+    "name": "Centro Instrucción PNP",
+    "shortName": "Centro Instrucción PNP",
+    "aliases": [
+      "Centro Instrucción PNP"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-los-meteoros",
+    "name": "Los Meteoros",
+    "shortName": "Los Meteoros",
+    "aliases": [
+      "Los Meteoros"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-08-ovalo-la-curva",
+    "name": "Óvalo la Curva",
+    "shortName": "Óvalo la Curva",
+    "aliases": [
+      "Óvalo la Curva"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/mapa-alimentador-metropolitano-SUR-LOS%20PROCERESvf.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-inr",
+    "name": "INR",
+    "shortName": "INR",
+    "aliases": [
+      "INR"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-confraternidad",
+    "name": "Confraternidad",
+    "shortName": "Confraternidad",
+    "aliases": [
+      "Confraternidad"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-pantanos-de-villa",
+    "name": "Pantanos de Villa",
+    "shortName": "Pantanos de Villa",
+    "aliases": [
+      "Pantanos de Villa"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-santa-rosa",
+    "name": "Santa Rosa",
+    "shortName": "Santa Rosa",
+    "aliases": [
+      "Santa Rosa"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-panamericana-sur",
+    "name": "Panamericana Sur",
+    "shortName": "Panamericana Sur",
+    "aliases": [
+      "Panamericana Sur"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-almacenes",
+    "name": "Almacenes",
+    "shortName": "Almacenes",
+    "aliases": [
+      "Almacenes"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-villa-panamericana",
+    "name": "Villa Panamericana",
+    "shortName": "Villa Panamericana",
+    "aliases": [
+      "Villa Panamericana"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-pastor-sevilla",
+    "name": "Pastor Sevilla",
+    "shortName": "Pastor Sevilla",
+    "aliases": [
+      "Pastor Sevilla"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-micaela-bastidas",
+    "name": "Micaela Bastidas",
+    "shortName": "Micaela Bastidas",
+    "aliases": [
+      "Micaela Bastidas"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-alamos",
+    "name": "Álamos",
+    "shortName": "Álamos",
+    "aliases": [
+      "Álamos"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-velasco-alvarado",
+    "name": "Velasco Alvarado",
+    "shortName": "Velasco Alvarado",
+    "aliases": [
+      "Velasco Alvarado"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-cesar-vallejo",
+    "name": "César Vallejo",
+    "shortName": "César Vallejo",
+    "aliases": [
+      "César Vallejo"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-jose-carlos-mariategui",
+    "name": "José Carlos Mariátegui",
+    "shortName": "José Carlos Mariátegui",
+    "aliases": [
+      "José Carlos Mariátegui"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-200-millas",
+    "name": "200 Millas",
+    "shortName": "200 Millas",
+    "aliases": [
+      "200 Millas"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-parque-zonal-huascar",
+    "name": "Parque Zonal Huáscar",
+    "shortName": "Parque Zonal Huáscar",
+    "aliases": [
+      "Parque Zonal Huáscar"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
+    }
+  },
+  {
+    "id": "metropolitano-as-04-lavalle",
+    "name": "Lavalle",
+    "shortName": "Lavalle",
+    "aliases": [
+      "Lavalle"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/mapa-alimentador-metropolitano-SUR-VILLA%20EL%20SALVADOR.png",
+      "checkedOn": "2026-12-14"
     }
   }
 ]

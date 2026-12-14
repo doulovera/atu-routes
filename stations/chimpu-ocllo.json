@@ -1,0 +1,114 @@
+{
+  "stop": "chimpu-ocllo",
+  "name": "Chimpu Ocllo",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 13",
+      "directionId": "expreso-13-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:00"
+      ],
+      "nextStops": [
+        "andres-belaunde",
+        "uni",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "los-incas",
+        "andres-belaunde",
+        "22-de-agosto",
+        "las-vegas",
+        "universidad",
+        "naranjal",
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "SAN JUAN DE DIOS",
+      "directionId": "feeder-san-juan-de-dios-chimpu-ocllo-to-polos",
+      "toward": "Polos",
+      "hours": [
+        "123456 05:00-00:00+1",
+        "7 05:00-23:00"
+      ],
+      "nextStops": [
+        "polos"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "UNIVERSITARIA (AN-11)",
+      "directionId": "feeder-universitaria-an-11-chimpu-ocllo-to-paradero-periurbana",
+      "toward": "Paradero Periurbana",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "paradero-periurbana"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "CARABAYLLO (AN-09)",
+      "directionId": "feeder-carabayllo-an-09-chimpu-ocllo-to-paradero-tokio",
+      "toward": "Paradero Tokio",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "paradero-tokio"
+      ],
+      "endpointsOnly": true
+    },
+    {
+      "service": "TORRE BLANCA",
+      "directionId": "feeder-torre-blanca-chimpu-ocllo-to-torre-blanca",
+      "toward": "Torre Blanca",
+      "hours": [
+        "123456 05:45-00:00+1",
+        "7 05:45-23:00"
+      ],
+      "nextStops": [
+        "torre-blanca"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-13-central-to-chimpu-ocllo",
+    "regular-b-central-to-chimpu-ocllo",
+    "feeder-san-juan-de-dios-polos-to-chimpu-ocllo",
+    "feeder-universitaria-an-11-paradero-periurbana-to-chimpu-ocllo",
+    "feeder-carabayllo-an-09-paradero-tokio-to-chimpu-ocllo",
+    "feeder-torre-blanca-torre-blanca-to-chimpu-ocllo"
+  ]
+}

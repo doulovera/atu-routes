@@ -1,42 +1,27 @@
 # atu-routes
 
-Metropolitano (Lima) routes and stops as plain JSON. Unofficial, not affiliated with ATU.
+Unofficial Metropolitano route data for Lima. All lookups use static JSON.
 
-The data was collected from the [ATU QR portal](https://portal.atu.gob.pe/QR/) on 2026-07-25 and copied from [atu-cli](https://github.com/doulovera/atu-cli).
+## Start here
 
-## Files
+Give the agent access to the repository and point it at [routing.json](routing.json). For example, “Usa routing.json para responder mis preguntas sobre el Metropolitano. Estoy en la estación Izaguirre y voy a Javier Prado.”
 
-| File | Contents |
-|---|---|
-| `data/services.json` | 45 routes: 19 trunk, 26 feeder |
-| `data/stops.json` | 81 stops and stations |
-| `data/lines.json` | The two groups, trunk and feeder |
-| `data/systems.json` | The transport system (Metropolitano) |
-| `data/metadata.json` | Collection date, totals and known gaps |
+The agent uses its clock in Lima time. If you only say “Estoy en la estación Izaguirre”, it asks “¿A qué estación vas?” The [Izaguirre file](stations/izaguirre.json) lists services you can board, their destinations, operating hours and remaining stops in travel order.
 
-## How it fits together
+- Each file under `stations/` uses IDs without the `metropolitano-` prefix. The digits in `12345 05:30-10:00` mean Monday through Friday. A trailing `+1` means the window ends the next day.
+- For a transfer, match a downstream stop to a stop before your destination on an arriving direction. Check both schedules. Platforms, walking times and connections are unverified.
+- A direction marked `endpointsOnly` can have intermediate stops. Never count it as a single hop.
 
-Each route in `services.json` has one or more `directions`. A direction's `stopIds` lists its stops in travel order, and each ID matches an `id` in `stops.json`.
+## Coverage
 
-`derivation` says where a direction's stop list came from:
+The [July 25, 2026 snapshot](https://github.com/doulovera/atu-cli/tree/ed3363f/data) has selective updates from [ATU](https://portal.atu.gob.pe/QR/) dated December 14, 2026. The data covers 45 services and 111 stop records. Of 89 directions, 85 have published hours. The station files omit four unverified reverse directions. Belaunde, Milagros de Jesús and Puno lack a named outer terminal. Of the scheduled directions, 42 list only endpoints.
 
-- `diagram`: read from the ATU route diagram
-- `editorial`: filled in by hand
-- `endpoints`: only the first and last stop are known
+There are no live arrivals, travel times, frequencies or holiday overrides. The 36 approximate station coordinates come from a [third-party Lima map](https://services4.arcgis.com/8KnFyBLU79Ab2ByM/arcgis/rest/services/Mapa_de_transporte_en_Lima_WFL1/FeatureServer/3). They cannot establish the nearest station across the full network.
 
-Print the stops of Regular B:
+## Maintaining the data
 
-```sh
-jq -r --slurpfile stops data/stops.json '
-  ($stops[0] | map({(.id): .shortName}) | add) as $names
-  | .[] | select(.id == "metropolitano-regular-b")
-  | .directions[0].stopIds[] | $names[.]
-' data/services.json
-```
+[Services](data/services.json) and [stops](data/stops.json) are the source of truth. Each direction lists ordered stop IDs and its own hours. Supplement links document individual corrections. [Metadata](data/metadata.json) records sources and limitations. [Lines](data/lines.json) and [systems](data/systems.json) describe the network.
 
-## Known gaps
+Update affected station files alongside any route or schedule change. For every scheduled direction, each stop except the last must list the remaining stops under `board`. Every stop except the first must include the direction in `arrivingDirectionIds`. Keep stop-specific time restrictions with the affected entries.
 
-- 41 of the 86 directions only have their first and last stop. Most are feeders.
-- 21 directions have no schedule.
-- No stop has coordinates.
-- Only the Metropolitano is covered.
+The former `metropolitano-aramburu` record and its duplicate Súper Expreso direction are consolidated under `metropolitano-comunidad-andina-aramburu`. Feeder stops with the same name as a trunk station have separate IDs where identified.

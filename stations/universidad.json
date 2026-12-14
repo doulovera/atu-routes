@@ -1,0 +1,142 @@
+{
+  "stop": "universidad",
+  "name": "UNIVERSIDAD",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-los-incas-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:00"
+      ],
+      "nextStops": [
+        "pacifico",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-central-to-los-incas",
+      "toward": "LOS INCAS",
+      "hours": [
+        "12345 05:45-10:00"
+      ],
+      "nextStops": [
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "naranjal",
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-22-de-agosto-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-08:00"
+      ],
+      "nextStops": [
+        "naranjal",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "TRAPICHE (AN-10)",
+      "directionId": "feeder-trapiche-an-10-pattern-1-universidad-to-peycar",
+      "toward": "Peycar",
+      "hours": [
+        "12345 06:00-08:30",
+        "12345 17:00-00:00+1"
+      ],
+      "nextStops": [
+        "villasol",
+        "yanbal",
+        "plaza-vea",
+        "el-alamo",
+        "botica",
+        "el-pinar",
+        "kiosko",
+        "trapiche-los-incas",
+        "alameda-el-pinar",
+        "oficina",
+        "san-felipe",
+        "remanso",
+        "peycar"
+      ]
+    },
+    {
+      "service": "TRAPICHE (AN-10)",
+      "directionId": "feeder-trapiche-an-10-pattern-3-universidad-to-el-alamo",
+      "toward": "El Álamo",
+      "hours": [
+        "123456 06:00-00:00+1",
+        "7 05:45-23:00"
+      ],
+      "nextStops": [
+        "villasol",
+        "yanbal",
+        "plaza-vea",
+        "el-alamo"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-11-los-incas-to-central",
+    "expreso-11-central-to-los-incas",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo",
+    "super-expreso-norte-22-de-agosto-to-central",
+    "feeder-trapiche-an-10-pattern-2-peycar-to-universidad",
+    "feeder-trapiche-an-10-pattern-4-el-alamo-to-universidad"
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "stop": "28-de-julio",
+  "name": "28 DE JULIO",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-ramon-castilla-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "plaza-de-flores",
+        "balta",
+        "bulevar",
+        "estadio-union",
+        "escuela-militar",
+        "fernando-teran",
+        "rosario-de-villa",
+        "matellini"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-matellini-to-ramon-castilla",
+      "toward": "RAMÓN CASTILLA",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "benavides",
+        "ricardo-palma",
+        "angamos",
+        "domingo-orue",
+        "comunidad-andina-aramburu",
+        "canaval-y-moreyra",
+        "javier-prado",
+        "canada",
+        "mexico",
+        "estadio-nacional",
+        "central",
+        "colmena",
+        "jiron-de-la-union",
+        "tacna",
+        "ramon-castilla"
+      ]
+    },
+    {
+      "service": "EXPRESO 1",
+      "directionId": "expreso-1-central-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "12345 05:30-21:00",
+        "67 06:30-21:00"
+      ],
+      "nextStops": [
+        "balta",
+        "estadio-union",
+        "fernando-teran",
+        "matellini"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "regular-c-ramon-castilla-to-matellini",
+    "regular-c-matellini-to-ramon-castilla",
+    "super-expreso-naranjal-to-28-de-julio",
+    "expreso-1-central-to-matellini",
+    "expreso-2-naranjal-to-28-de-julio",
+    "expreso-3-naranjal-to-28-de-julio"
+  ]
+}

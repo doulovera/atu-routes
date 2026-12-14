@@ -1,0 +1,25 @@
+{
+  "stop": "comisaria",
+  "name": "Comisaría",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "La Ensenada Expreso",
+      "directionId": "feeder-expreso-comisaria-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:00-11:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "naranjal"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-expreso-naranjal-to-comisaria"
+  ]
+}

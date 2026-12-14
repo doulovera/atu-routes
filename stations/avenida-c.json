@@ -1,0 +1,25 @@
+{
+  "stop": "avenida-c",
+  "name": "Avenida C",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "LOS ALISOS (AN-15)",
+      "directionId": "feeder-los-alisos-an-15-avenida-c-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "naranjal"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-los-alisos-an-15-naranjal-to-avenida-c"
+  ]
+}

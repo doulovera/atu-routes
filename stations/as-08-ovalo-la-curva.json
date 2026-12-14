@@ -1,0 +1,24 @@
+{
+  "stop": "as-08-ovalo-la-curva",
+  "name": "Óvalo la Curva",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "LOS PRÓCERES (AS-08)",
+      "directionId": "feeder-los-proceres-as-08-as-08-d-tristan-y-moscoso-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "matellini"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-los-proceres-as-08-as-08-d-tristan-y-moscoso-to-matellini"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "stop": "polos",
+  "name": "Polos",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "SAN JUAN DE DIOS",
+      "directionId": "feeder-san-juan-de-dios-polos-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "123456 05:00-00:00+1",
+        "7 05:00-23:00"
+      ],
+      "nextStops": [
+        "chimpu-ocllo"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-san-juan-de-dios-chimpu-ocllo-to-polos"
+  ]
+}

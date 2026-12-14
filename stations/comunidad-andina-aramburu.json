@@ -1,0 +1,85 @@
+{
+  "stop": "comunidad-andina-aramburu",
+  "name": "COMUNIDAD ANDINA / ARAMBURÚ",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-ramon-castilla-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "domingo-orue",
+        "angamos",
+        "ricardo-palma",
+        "benavides",
+        "28-de-julio",
+        "plaza-de-flores",
+        "balta",
+        "bulevar",
+        "estadio-union",
+        "escuela-militar",
+        "fernando-teran",
+        "rosario-de-villa",
+        "matellini"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-matellini-to-ramon-castilla",
+      "toward": "RAMÓN CASTILLA",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "canaval-y-moreyra",
+        "javier-prado",
+        "canada",
+        "mexico",
+        "estadio-nacional",
+        "central",
+        "colmena",
+        "jiron-de-la-union",
+        "tacna",
+        "ramon-castilla"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO",
+      "directionId": "super-expreso-naranjal-to-28-de-julio",
+      "toward": "28 DE JULIO",
+      "hours": [
+        "12345 05:30-09:00",
+        "6 06:00-09:00"
+      ],
+      "nextStops": [
+        "angamos",
+        "benavides",
+        "28-de-julio"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO",
+      "directionId": "super-expreso-comunidad-andina-aramburu-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 17:00-21:00"
+      ],
+      "nextStops": [
+        "canaval-y-moreyra",
+        "naranjal"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "regular-c-ramon-castilla-to-matellini",
+    "regular-c-matellini-to-ramon-castilla",
+    "super-expreso-naranjal-to-28-de-julio"
+  ]
+}

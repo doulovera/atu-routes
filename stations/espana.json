@@ -1,0 +1,183 @@
+{
+  "stop": "espana",
+  "name": "ESPAÑA",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 9",
+      "directionId": "expreso-9-plaza-de-flores-to-uni",
+      "toward": "UNI",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "central",
+        "caqueta",
+        "uni"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "quilca",
+        "dos-de-mayo",
+        "caqueta",
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal",
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:30"
+      ],
+      "nextStops": [
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:35-11:00"
+      ],
+      "nextStops": [
+        "quilca",
+        "dos-de-mayo",
+        "caqueta",
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-22-de-agosto-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-08:00"
+      ],
+      "nextStops": [
+        "central"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-naranjal-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:00",
+        "12345 16:30-20:30"
+      ],
+      "nextStops": [
+        "central"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:30-10:00",
+        "12345 17:00-21:00"
+      ],
+      "nextStops": [
+        "quilca",
+        "dos-de-mayo",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-naranjal-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "central",
+        "canada",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "ricardo-palma",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-plaza-de-flores-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "caqueta",
+        "uni",
+        "tomas-valle",
+        "izaguirre",
+        "naranjal"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-9-plaza-de-flores-to-uni",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo",
+    "regular-d-naranjal-to-central",
+    "regular-d-central-to-naranjal",
+    "super-expreso-norte-22-de-agosto-to-central",
+    "super-expreso-norte-naranjal-to-central",
+    "super-expreso-norte-central-to-naranjal",
+    "expreso-5-naranjal-to-plaza-de-flores",
+    "expreso-5-plaza-de-flores-to-naranjal"
+  ]
+}

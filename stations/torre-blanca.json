@@ -1,0 +1,25 @@
+{
+  "stop": "torre-blanca",
+  "name": "Torre Blanca",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "TORRE BLANCA",
+      "directionId": "feeder-torre-blanca-torre-blanca-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "chimpu-ocllo"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-torre-blanca-chimpu-ocllo-to-torre-blanca"
+  ]
+}

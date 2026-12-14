@@ -1,0 +1,102 @@
+{
+  "stop": "22-de-agosto",
+  "name": "22 DE AGOSTO",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-los-incas-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 05:00-10:00"
+      ],
+      "nextStops": [
+        "las-vegas",
+        "universidad",
+        "pacifico",
+        "central"
+      ]
+    },
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-central-to-los-incas",
+      "toward": "LOS INCAS",
+      "hours": [
+        "12345 05:45-10:00"
+      ],
+      "nextStops": [
+        "andres-belaunde",
+        "los-incas"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-chimpu-ocllo-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "las-vegas",
+        "universidad",
+        "naranjal",
+        "izaguirre",
+        "pacifico",
+        "independencia",
+        "los-jazmines",
+        "tomas-valle",
+        "el-milagro",
+        "honorio-delgado",
+        "uni",
+        "parque-del-trabajo",
+        "caqueta",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-22-de-agosto-to-central",
+      "toward": "CENTRAL",
+      "hours": [
+        "12345 06:00-08:00"
+      ],
+      "nextStops": [
+        "las-vegas",
+        "universidad",
+        "naranjal",
+        "dos-de-mayo",
+        "quilca",
+        "espana",
+        "central"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-11-los-incas-to-central",
+    "expreso-11-central-to-los-incas",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-b-central-to-chimpu-ocllo"
+  ]
+}

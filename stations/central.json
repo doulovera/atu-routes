@@ -1,0 +1,336 @@
+{
+  "stop": "central",
+  "name": "CENTRAL",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "EXPRESO 11",
+      "directionId": "expreso-11-central-to-los-incas",
+      "toward": "LOS INCAS",
+      "hours": [
+        "12345 05:45-10:00"
+      ],
+      "nextStops": [
+        "naranjal",
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas"
+      ]
+    },
+    {
+      "service": "EXPRESO 13",
+      "directionId": "expreso-13-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 05:50-10:00"
+      ],
+      "nextStops": [
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "EXPRESO 9",
+      "directionId": "expreso-9-plaza-de-flores-to-uni",
+      "toward": "UNI",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "caqueta",
+        "uni"
+      ]
+    },
+    {
+      "service": "REGULAR A",
+      "directionId": "regular-a-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:35-23:00",
+        "7 05:35-22:00"
+      ],
+      "nextStops": [
+        "colmena",
+        "jiron-de-la-union",
+        "tacna",
+        "ramon-castilla",
+        "caqueta",
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "REGULAR B",
+      "directionId": "regular-b-central-to-chimpu-ocllo",
+      "toward": "Chimpu Ocllo",
+      "hours": [
+        "12345 10:00-23:00",
+        "6 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "espana",
+        "quilca",
+        "dos-de-mayo",
+        "caqueta",
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal",
+        "universidad",
+        "las-vegas",
+        "22-de-agosto",
+        "andres-belaunde",
+        "los-incas",
+        "chimpu-ocllo"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-ramon-castilla-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "estadio-nacional",
+        "mexico",
+        "canada",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "comunidad-andina-aramburu",
+        "domingo-orue",
+        "angamos",
+        "ricardo-palma",
+        "benavides",
+        "28-de-julio",
+        "plaza-de-flores",
+        "balta",
+        "bulevar",
+        "estadio-union",
+        "escuela-militar",
+        "fernando-teran",
+        "rosario-de-villa",
+        "matellini"
+      ]
+    },
+    {
+      "service": "REGULAR C",
+      "directionId": "regular-c-matellini-to-ramon-castilla",
+      "toward": "RAMÓN CASTILLA",
+      "hours": [
+        "123456 05:00-23:00",
+        "7 05:00-22:00"
+      ],
+      "nextStops": [
+        "colmena",
+        "jiron-de-la-union",
+        "tacna",
+        "ramon-castilla"
+      ]
+    },
+    {
+      "service": "REGULAR D",
+      "directionId": "regular-d-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:35-11:00"
+      ],
+      "nextStops": [
+        "espana",
+        "quilca",
+        "dos-de-mayo",
+        "caqueta",
+        "parque-del-trabajo",
+        "uni",
+        "honorio-delgado",
+        "el-milagro",
+        "tomas-valle",
+        "los-jazmines",
+        "independencia",
+        "pacifico",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "SÚPER EXPRESO NORTE",
+      "directionId": "super-expreso-norte-central-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 05:30-10:00",
+        "12345 17:00-21:00"
+      ],
+      "nextStops": [
+        "espana",
+        "quilca",
+        "dos-de-mayo",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "EXPRESO 1",
+      "directionId": "expreso-1-central-to-matellini",
+      "toward": "MATELLINI",
+      "hours": [
+        "12345 05:30-21:00",
+        "67 06:30-21:00"
+      ],
+      "nextStops": [
+        "estadio-nacional",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "28-de-julio",
+        "balta",
+        "estadio-union",
+        "fernando-teran",
+        "matellini"
+      ]
+    },
+    {
+      "service": "EXPRESO 12",
+      "directionId": "expreso-12-central-to-benavides",
+      "toward": "BENAVIDES",
+      "hours": [
+        "12345 05:45-10:00"
+      ],
+      "nextStops": [
+        "estadio-nacional",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "benavides"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-naranjal-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "canada",
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "ricardo-palma",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "EXPRESO 5",
+      "directionId": "expreso-5-plaza-de-flores-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "12345 09:00-17:00",
+        "6 05:15-20:20"
+      ],
+      "nextStops": [
+        "espana",
+        "caqueta",
+        "uni",
+        "tomas-valle",
+        "izaguirre",
+        "naranjal"
+      ]
+    },
+    {
+      "service": "EXPRESO 6",
+      "directionId": "expreso-6-izaguirre-to-benavides",
+      "toward": "BENAVIDES",
+      "hours": [
+        "12345 05:30-10:00"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "benavides"
+      ]
+    },
+    {
+      "service": "EXPRESO 7",
+      "directionId": "expreso-7-tomas-valle-to-angamos",
+      "toward": "ANGAMOS",
+      "hours": [
+        "12345 05:30-09:00"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos"
+      ]
+    },
+    {
+      "service": "EXPRESO 8",
+      "directionId": "expreso-8-izaguirre-to-plaza-de-flores",
+      "toward": "PLAZA DE FLORES",
+      "hours": [
+        "12345 17:00-20:20"
+      ],
+      "nextStops": [
+        "javier-prado",
+        "canaval-y-moreyra",
+        "angamos",
+        "benavides",
+        "plaza-de-flores"
+      ]
+    },
+    {
+      "service": "EXPRESO 8",
+      "directionId": "expreso-8-plaza-de-flores-to-izaguirre",
+      "toward": "IZAGUIRRE",
+      "hours": [
+        "12345 17:00-21:00"
+      ],
+      "nextStops": [
+        "uni",
+        "tomas-valle",
+        "independencia",
+        "izaguirre"
+      ]
+    }
+  ],
+  "arrivingDirectionIds": [
+    "expreso-11-los-incas-to-central",
+    "expreso-13-chimpu-ocllo-to-central",
+    "expreso-9-plaza-de-flores-to-uni",
+    "regular-a-naranjal-to-central",
+    "regular-b-chimpu-ocllo-to-central",
+    "regular-c-ramon-castilla-to-matellini",
+    "regular-c-matellini-to-ramon-castilla",
+    "regular-d-naranjal-to-central",
+    "super-expreso-norte-22-de-agosto-to-central",
+    "super-expreso-norte-naranjal-to-central",
+    "expreso-1-matellini-to-central",
+    "expreso-10-naranjal-to-central",
+    "expreso-5-naranjal-to-plaza-de-flores",
+    "expreso-5-plaza-de-flores-to-naranjal",
+    "expreso-6-izaguirre-to-benavides",
+    "expreso-7-tomas-valle-to-angamos",
+    "expreso-8-izaguirre-to-plaza-de-flores",
+    "expreso-8-plaza-de-flores-to-izaguirre"
+  ]
+}

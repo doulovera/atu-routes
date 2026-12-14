@@ -1,0 +1,25 @@
+{
+  "stop": "paradero-u",
+  "name": "Paradero U",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "SANTO DOMINGO (AN-10)",
+      "directionId": "feeder-santo-domingo-an-10-paradero-u-to-naranjal",
+      "toward": "NARANJAL",
+      "hours": [
+        "123456 05:00-23:30",
+        "7 05:00-22:30"
+      ],
+      "nextStops": [
+        "naranjal"
+      ],
+      "endpointsOnly": true
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-santo-domingo-an-10-naranjal-to-paradero-u"
+  ]
+}

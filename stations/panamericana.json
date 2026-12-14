@@ -1,0 +1,11 @@
+{
+  "stop": "panamericana",
+  "name": "Panamericana",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [],
+  "arrivingDirectionIds": [
+    "feeder-america-as-07-matellini-to-panamericana"
+  ]
+}

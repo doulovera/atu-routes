@@ -1,0 +1,25 @@
+{
+  "stop": "as-04-200-millas",
+  "name": "200 Millas",
+  "timeZone": "America/Lima",
+  "guide": "routing.json",
+  "hoursKey": "1=Mon … 7=Sun, +1 ends next day. Service windows only, no live arrivals.",
+  "board": [
+    {
+      "service": "VILLA EL SALVADOR (AS-04)",
+      "directionId": "feeder-villa-el-salvador-as-04-matellini-to-as-04-parque-zonal-huascar",
+      "toward": "Parque Zonal Huáscar",
+      "hours": [
+        "123456 05:30-00:00+1",
+        "7 05:30-23:00"
+      ],
+      "nextStops": [
+        "as-04-parque-zonal-huascar"
+      ],
+      "stopWindows": {}
+    }
+  ],
+  "arrivingDirectionIds": [
+    "feeder-villa-el-salvador-as-04-matellini-to-as-04-parque-zonal-huascar"
+  ]
+}
