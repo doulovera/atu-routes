@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "metropolitano-22-de-agosto",
+    "name": "ESTACIÓN 22 DE AGOSTO",
+    "shortName": "22 DE AGOSTO",
+    "aliases": [
+      "22 DE AGOSTO",
+      "22 de Agosto",
+      "Estación 22 DE AGOSTO",
+      "Estación 22 de Agosto",
+      "Terminal 22 DE AGOSTO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/22-Agosto/",
+      "retrievedAt": "2026-07-25T06:09:40.106Z"
+    }
+  },
+  {
+    "id": "metropolitano-28-de-julio",
+    "name": "ESTACIÓN 28 DE JULIO",
+    "shortName": "28 DE JULIO",
+    "aliases": [
+      "28 DE JULIO",
+      "28 de Julio",
+      "Estación 28 DE JULIO",
+      "Estación 28 de Julio",
+      "Terminal 28 DE JULIO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/28Julio/",
+      "retrievedAt": "2026-07-25T06:09:40.579Z"
+    }
+  },
+  {
+    "id": "metropolitano-andres-belaunde",
+    "name": "ESTACIÓN ANDRÉS BELAUNDE",
+    "shortName": "ANDRÉS BELAUNDE",
+    "aliases": [
+      "ANDRÉS BELAUNDE",
+      "Andrés Belaunde",
+      "Estación ANDRÉS BELAUNDE",
+      "Terminal ANDRÉS BELAUNDE"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Andres-Belaunde/",
+      "retrievedAt": "2026-07-25T06:09:41.077Z"
+    }
+  },
+  {
+    "id": "metropolitano-angamos",
+    "name": "ESTACIÓN ANGAMOS",
+    "shortName": "ANGAMOS",
+    "aliases": [
+      "ANGAMOS",
+      "Angamos",
+      "Estación ANGAMOS",
+      "Estación Angamos",
+      "Terminal ANGAMOS"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Angamos/",
+      "retrievedAt": "2026-07-25T06:09:41.362Z"
+    }
+  },
+  {
+    "id": "metropolitano-comunidad-andina-aramburu",
+    "name": "ESTACIÓN COMUNIDAD ANDINA / ARAMBURÚ",
+    "shortName": "COMUNIDAD ANDINA / ARAMBURÚ",
+    "aliases": [
+      "COMUNIDAD ANDINA / ARAMBURÚ",
+      "Comunidad Andina / Aramburú",
+      "Estación COMUNIDAD ANDINA / ARAMBURÚ",
+      "Terminal COMUNIDAD ANDINA / ARAMBURÚ"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Aramburu/",
+      "retrievedAt": "2026-07-25T06:09:41.667Z"
+    }
+  },
+  {
+    "id": "metropolitano-balta",
+    "name": "ESTACIÓN BALTA",
+    "shortName": "BALTA",
+    "aliases": [
+      "BALTA",
+      "Balta",
+      "Estación BALTA",
+      "Terminal BALTA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Balta/",
+      "retrievedAt": "2026-07-25T06:09:41.949Z"
+    }
+  },
+  {
+    "id": "metropolitano-benavides",
+    "name": "ESTACIÓN BENAVIDES",
+    "shortName": "BENAVIDES",
+    "aliases": [
+      "BENAVIDES",
+      "Benavides",
+      "Estación BENAVIDES",
+      "Estación Benavides",
+      "Terminal BENAVIDES"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Benavides/",
+      "retrievedAt": "2026-07-25T06:09:42.225Z"
+    }
+  },
+  {
+    "id": "metropolitano-bulevar",
+    "name": "ESTACIÓN BULEVAR",
+    "shortName": "BULEVAR",
+    "aliases": [
+      "BULEVAR",
+      "Bulevar",
+      "Estación BULEVAR",
+      "Terminal BULEVAR"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Bulevar/",
+      "retrievedAt": "2026-07-25T06:09:42.504Z"
+    }
+  },
+  {
+    "id": "metropolitano-canada",
+    "name": "ESTACIÓN CANADÁ",
+    "shortName": "CANADÁ",
+    "aliases": [
+      "CANADÁ",
+      "Canadá",
+      "Estación CANADÁ",
+      "Terminal CANADÁ"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Canada/",
+      "retrievedAt": "2026-07-25T06:09:42.784Z"
+    }
+  },
+  {
+    "id": "metropolitano-canaval-y-moreyra",
+    "name": "ESTACIÓN CANAVAL Y MOREYRA",
+    "shortName": "CANAVAL Y MOREYRA",
+    "aliases": [
+      "CANAVAL Y MOREYRA",
+      "Canaval y Moreyra",
+      "Estación CANAVAL Y MOREYRA",
+      "Terminal CANAVAL Y MOREYRA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/CanavalyMoreyra/",
+      "retrievedAt": "2026-07-25T06:09:43.083Z"
+    }
+  },
+  {
+    "id": "metropolitano-caqueta",
+    "name": "ESTACIÓN CAQUETÁ",
+    "shortName": "CAQUETÁ",
+    "aliases": [
+      "CAQUETÁ",
+      "Caquetá",
+      "Estación CAQUETÁ",
+      "Terminal CAQUETÁ"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Caqueta/",
+      "retrievedAt": "2026-07-25T06:09:43.368Z"
+    }
+  },
+  {
+    "id": "metropolitano-colmena",
+    "name": "ESTACIÓN COLMENA",
+    "shortName": "COLMENA",
+    "aliases": [
+      "COLMENA",
+      "Colmena",
+      "Estación COLMENA",
+      "Terminal COLMENA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Colmena/",
+      "retrievedAt": "2026-07-25T06:09:43.994Z"
+    }
+  },
+  {
+    "id": "metropolitano-domingo-orue",
+    "name": "ESTACIÓN DOMINGO ORUÉ",
+    "shortName": "DOMINGO ORUÉ",
+    "aliases": [
+      "DOMINGO ORUÉ",
+      "Domingo Orué",
+      "Estación DOMINGO ORUÉ",
+      "Terminal DOMINGO ORUÉ"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/DomingoOrue/",
+      "retrievedAt": "2026-07-25T06:09:44.272Z"
+    }
+  },
+  {
+    "id": "metropolitano-dos-de-mayo",
+    "name": "ESTACIÓN DOS DE MAYO",
+    "shortName": "DOS DE MAYO",
+    "aliases": [
+      "DOS DE MAYO",
+      "Dos de Mayo",
+      "Estación DOS DE MAYO",
+      "Terminal DOS DE MAYO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/DosMayo/",
+      "retrievedAt": "2026-07-25T06:09:44.548Z"
+    }
+  },
+  {
+    "id": "metropolitano-el-milagro",
+    "name": "ESTACIÓN EL MILAGRO",
+    "shortName": "EL MILAGRO",
+    "aliases": [
+      "EL MILAGRO",
+      "El Milagro",
+      "Estación EL MILAGRO",
+      "Terminal EL MILAGRO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/ElMilagro/",
+      "retrievedAt": "2026-07-25T06:09:44.848Z"
+    }
+  },
+  {
+    "id": "metropolitano-escuela-militar",
+    "name": "ESTACIÓN ESCUELA MILITAR",
+    "shortName": "ESCUELA MILITAR",
+    "aliases": [
+      "ESCUELA MILITAR",
+      "Escuela Militar",
+      "Estación ESCUELA MILITAR",
+      "Terminal ESCUELA MILITAR"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/EscuelaMilitar/",
+      "retrievedAt": "2026-07-25T06:09:45.128Z"
+    }
+  },
+  {
+    "id": "metropolitano-espana",
+    "name": "ESTACIÓN ESPAÑA",
+    "shortName": "ESPAÑA",
+    "aliases": [
+      "ESPAÑA",
+      "España",
+      "Estación ESPAÑA",
+      "Terminal ESPAÑA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Espana/",
+      "retrievedAt": "2026-07-25T06:09:45.408Z"
+    }
+  },
+  {
+    "id": "metropolitano-central",
+    "name": "ESTACIÓN CENTRAL",
+    "shortName": "CENTRAL",
+    "aliases": [
+      "CENTRAL",
+      "Estación CENTRAL",
+      "Estación Central",
+      "Terminal CENTRAL"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/EstacionCentral/",
+      "retrievedAt": "2026-07-25T06:09:45.685Z"
+    }
+  },
+  {
+    "id": "metropolitano-estadio-nacional",
+    "name": "ESTACIÓN ESTADIO NACIONAL",
+    "shortName": "ESTADIO NACIONAL",
+    "aliases": [
+      "ESTADIO NACIONAL",
+      "Estación ESTADIO NACIONAL",
+      "Estadio Nacional",
+      "Terminal ESTADIO NACIONAL"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/EstadioNacional/",
+      "retrievedAt": "2026-07-25T06:09:45.992Z"
+    }
+  },
+  {
+    "id": "metropolitano-honorio-delgado",
+    "name": "ESTACIÓN HONORIO DELGADO",
+    "shortName": "HONORIO DELGADO",
+    "aliases": [
+      "Estación HONORIO DELGADO",
+      "HONORIO DELGADO",
+      "Honorio Delgado",
+      "Terminal HONORIO DELGADO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/HonorioDelgado/",
+      "retrievedAt": "2026-07-25T06:09:46.271Z"
+    }
+  },
+  {
+    "id": "metropolitano-independencia",
+    "name": "ESTACIÓN INDEPENDENCIA",
+    "shortName": "INDEPENDENCIA",
+    "aliases": [
+      "Estación INDEPENDENCIA",
+      "INDEPENDENCIA",
+      "Independencia",
+      "Terminal INDEPENDENCIA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Independencia/",
+      "retrievedAt": "2026-07-25T06:09:46.550Z"
+    }
+  },
+  {
+    "id": "metropolitano-izaguirre",
+    "name": "ESTACIÓN IZAGUIRRE",
+    "shortName": "IZAGUIRRE",
+    "aliases": [
+      "Estación IZAGUIRRE",
+      "Estación Izaguirre",
+      "IZAGUIRRE",
+      "Izaguirre",
+      "Terminal IZAGUIRRE"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Izaguirre/",
+      "retrievedAt": "2026-07-25T06:09:46.830Z"
+    }
+  },
+  {
+    "id": "metropolitano-javier-prado",
+    "name": "ESTACIÓN JAVIER PRADO",
+    "shortName": "JAVIER PRADO",
+    "aliases": [
+      "Estación JAVIER PRADO",
+      "JAVIER PRADO",
+      "Javier Prado",
+      "Terminal JAVIER PRADO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/JavierPrado/",
+      "retrievedAt": "2026-07-25T06:09:47.110Z"
+    }
+  },
+  {
+    "id": "metropolitano-jiron-de-la-union",
+    "name": "ESTACIÓN JIRÓN DE LA UNIÓN",
+    "shortName": "JIRÓN DE LA UNIÓN",
+    "aliases": [
+      "Estación JIRÓN DE LA UNIÓN",
+      "JIRÓN DE LA UNIÓN",
+      "Jirón de la Unión",
+      "Terminal JIRÓN DE LA UNIÓN"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/JironUnion/",
+      "retrievedAt": "2026-07-25T06:09:47.390Z"
+    }
+  },
+  {
+    "id": "metropolitano-las-vegas",
+    "name": "ESTACIÓN LAS VEGAS",
+    "shortName": "LAS VEGAS",
+    "aliases": [
+      "Estación LAS VEGAS",
+      "LAS VEGAS",
+      "Las Vegas",
+      "Terminal LAS VEGAS"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/LasVegas/",
+      "retrievedAt": "2026-07-25T06:09:47.668Z"
+    }
+  },
+  {
+    "id": "metropolitano-los-incas",
+    "name": "ESTACIÓN LOS INCAS",
+    "shortName": "LOS INCAS",
+    "aliases": [
+      "Estación LOS INCAS",
+      "Estación Los Incas",
+      "LOS INCAS",
+      "Los Incas",
+      "Terminal LOS INCAS"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Collique/",
+      "retrievedAt": "2026-07-25T06:09:20.828Z"
+    }
+  },
+  {
+    "id": "metropolitano-los-jazmines",
+    "name": "ESTACIÓN LOS JAZMINES",
+    "shortName": "LOS JAZMINES",
+    "aliases": [
+      "Estación LOS JAZMINES",
+      "LOS JAZMINES",
+      "Los Jazmines",
+      "Terminal LOS JAZMINES"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/LosJazmines/",
+      "retrievedAt": "2026-07-25T06:09:48.236Z"
+    }
+  },
+  {
+    "id": "metropolitano-matellini",
+    "name": "TERMINAL MATELLINI",
+    "shortName": "MATELLINI",
+    "aliases": [
+      "Estación MATELLINI",
+      "MATELLINI",
+      "Matellini",
+      "Terminal MATELLINI",
+      "Terminal Matellini"
+    ],
+    "type": "terminal",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/America/",
+      "retrievedAt": "2026-07-25T06:09:36.130Z"
+    }
+  },
+  {
+    "id": "metropolitano-mexico",
+    "name": "ESTACIÓN MÉXICO",
+    "shortName": "MÉXICO",
+    "aliases": [
+      "Estación MÉXICO",
+      "MÉXICO",
+      "México",
+      "Terminal MÉXICO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Mexico/",
+      "retrievedAt": "2026-07-25T06:09:48.797Z"
+    }
+  },
+  {
+    "id": "metropolitano-naranjal",
+    "name": "TERMINAL NARANJAL",
+    "shortName": "NARANJAL",
+    "aliases": [
+      "Estación NARANJAL",
+      "NARANJAL",
+      "Naranjal",
+      "Terminal NARANJAL",
+      "Terminal Naranjal"
+    ],
+    "type": "terminal",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Collique/",
+      "retrievedAt": "2026-07-25T06:09:20.828Z"
+    }
+  },
+  {
+    "id": "metropolitano-pacifico",
+    "name": "ESTACIÓN PACÍFICO",
+    "shortName": "PACÍFICO",
+    "aliases": [
+      "Estación PACÍFICO",
+      "PACÍFICO",
+      "Pacífico",
+      "Terminal PACÍFICO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Pacifico/",
+      "retrievedAt": "2026-07-25T06:09:49.371Z"
+    }
+  },
+  {
+    "id": "metropolitano-parque-del-trabajo",
+    "name": "ESTACIÓN PARQUE DEL TRABAJO",
+    "shortName": "PARQUE DEL TRABAJO",
+    "aliases": [
+      "Estación PARQUE DEL TRABAJO",
+      "PARQUE DEL TRABAJO",
+      "Parque del Trabajo",
+      "Terminal PARQUE DEL TRABAJO"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/ParqueTrabajo/",
+      "retrievedAt": "2026-07-25T06:09:49.652Z"
+    }
+  },
+  {
+    "id": "metropolitano-plaza-de-flores",
+    "name": "ESTACIÓN PLAZA DE FLORES",
+    "shortName": "PLAZA DE FLORES",
+    "aliases": [
+      "Estación PLAZA DE FLORES",
+      "Estación Plaza de Flores",
+      "PLAZA DE FLORES",
+      "Plaza de Flores",
+      "Terminal PLAZA DE FLORES"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/PlazaFlores/",
+      "retrievedAt": "2026-07-25T06:09:49.930Z"
+    }
+  },
+  {
+    "id": "metropolitano-quilca",
+    "name": "ESTACIÓN QUILCA",
+    "shortName": "QUILCA",
+    "aliases": [
+      "Estación QUILCA",
+      "QUILCA",
+      "Quilca",
+      "Terminal QUILCA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Quilca/",
+      "retrievedAt": "2026-07-25T06:09:50.208Z"
+    }
+  },
+  {
+    "id": "metropolitano-ramon-castilla",
+    "name": "ESTACIÓN RAMÓN CASTILLA",
+    "shortName": "RAMÓN CASTILLA",
+    "aliases": [
+      "Estación RAMÓN CASTILLA",
+      "Estación Ramón Castilla",
+      "RAMÓN CASTILLA",
+      "Ramón Castilla",
+      "Terminal RAMÓN CASTILLA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/RamonCastilla/",
+      "retrievedAt": "2026-07-25T06:09:50.499Z"
+    }
+  },
+  {
+    "id": "metropolitano-ricardo-palma",
+    "name": "ESTACIÓN RICARDO PALMA",
+    "shortName": "RICARDO PALMA",
+    "aliases": [
+      "Estación RICARDO PALMA",
+      "Estación Ricardo Palma",
+      "RICARDO PALMA",
+      "Ricardo Palma",
+      "Terminal RICARDO PALMA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/RicardoPalma/",
+      "retrievedAt": "2026-07-25T06:09:50.779Z"
+    }
+  },
+  {
+    "id": "metropolitano-rosario-de-villa",
+    "name": "ESTACIÓN ROSARIO DE VILLA",
+    "shortName": "ROSARIO DE VILLA",
+    "aliases": [
+      "Estación ROSARIO DE VILLA",
+      "ROSARIO DE VILLA",
+      "Rosario de Villa",
+      "Terminal ROSARIO DE VILLA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/RosarioVilla/",
+      "retrievedAt": "2026-07-25T06:09:51.059Z"
+    }
+  },
+  {
+    "id": "metropolitano-tacna",
+    "name": "ESTACIÓN TACNA",
+    "shortName": "TACNA",
+    "aliases": [
+      "Estación TACNA",
+      "TACNA",
+      "Tacna",
+      "Terminal TACNA"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularC.php",
+      "retrievedAt": "2026-07-25T06:09:54.016Z"
+    }
+  },
+  {
+    "id": "metropolitano-fernando-teran",
+    "name": "ESTACIÓN FERNANDO TERÁN",
+    "shortName": "FERNANDO TERÁN",
+    "aliases": [
+      "Estación FERNANDO TERÁN",
+      "FERNANDO TERÁN",
+      "Fernando Terán",
+      "Terminal FERNANDO TERÁN"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularC.php",
+      "retrievedAt": "2026-07-25T06:09:54.016Z"
+    }
+  },
+  {
+    "id": "metropolitano-tomas-valle",
+    "name": "ESTACIÓN TOMÁS VALLE",
+    "shortName": "TOMÁS VALLE",
+    "aliases": [
+      "Estación TOMÁS VALLE",
+      "Estación Tomás Valle",
+      "TOMÁS VALLE",
+      "Terminal TOMÁS VALLE",
+      "Tomás Valle"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/Lechucero.php",
+      "retrievedAt": "2026-07-25T06:09:52.892Z"
+    }
+  },
+  {
+    "id": "metropolitano-uni",
+    "name": "ESTACIÓN UNI",
+    "shortName": "UNI",
+    "aliases": [
+      "Estación UNI",
+      "Terminal UNI",
+      "UNI"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/EX13-NS.php",
+      "retrievedAt": "2026-07-25T06:09:51.796Z"
+    }
+  },
+  {
+    "id": "metropolitano-estadio-union",
+    "name": "ESTACIÓN ESTADIO UNIÓN",
+    "shortName": "ESTADIO UNIÓN",
+    "aliases": [
+      "ESTADIO UNIÓN",
+      "Estación ESTADIO UNIÓN",
+      "Estadio Unión",
+      "Terminal ESTADIO UNIÓN"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularC.php",
+      "retrievedAt": "2026-07-25T06:09:54.016Z"
+    }
+  },
+  {
+    "id": "metropolitano-universidad",
+    "name": "ESTACIÓN UNIVERSIDAD",
+    "shortName": "UNIVERSIDAD",
+    "aliases": [
+      "Estación UNIVERSIDAD",
+      "Estación Universidad",
+      "Terminal UNIVERSIDAD",
+      "UNIVERSIDAD",
+      "Universidad"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-chimpu-ocllo",
+    "name": "Terminal Chimpu Ocllo",
+    "shortName": "Chimpu Ocllo",
+    "aliases": [
+      "Chimpu Ocllo",
+      "Terminal Chimpu Ocllo"
+    ],
+    "type": "terminal",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresChimpuOcllo/SanJuanDeDios/",
+      "retrievedAt": "2026-07-25T06:09:17.684Z"
+    }
+  },
+  {
+    "id": "metropolitano-aramburu",
+    "name": "Estación Aramburú",
+    "shortName": "Aramburú",
+    "aliases": [
+      "Estación Aramburú"
+    ],
+    "type": "station",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/SX-M.php",
+      "retrievedAt": "2026-07-25T06:09:54.837Z"
+    }
+  },
+  {
+    "id": "metropolitano-polos",
+    "name": "Polos",
+    "shortName": "Polos",
+    "aliases": [
+      "Polos"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresChimpuOcllo/SanJuanDeDios/",
+      "retrievedAt": "2026-07-25T06:09:17.684Z"
+    }
+  },
+  {
+    "id": "metropolitano-paradero-periurbana",
+    "name": "Paradero Periurbana",
+    "shortName": "Paradero Periurbana",
+    "aliases": [
+      "Paradero Periurbana",
+      "paradero Periurbana"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresChimpuOcllo/Universitaria/",
+      "retrievedAt": "2026-07-25T06:09:19.017Z"
+    }
+  },
+  {
+    "id": "metropolitano-paradero-tokio",
+    "name": "Paradero Tokio",
+    "shortName": "Paradero Tokio",
+    "aliases": [
+      "Paradero Tokio",
+      "paradero Tokio"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Carabayllo/",
+      "retrievedAt": "2026-07-25T06:09:19.933Z"
+    }
+  },
+  {
+    "id": "metropolitano-paradero-rio-seco",
+    "name": "Paradero Río Seco",
+    "shortName": "Paradero Río Seco",
+    "aliases": [
+      "Paradero Río Seco",
+      "paradero Río Seco"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Collique/",
+      "retrievedAt": "2026-07-25T06:09:20.828Z"
+    }
+  },
+  {
+    "id": "metropolitano-francisco-de-zela",
+    "name": "Francisco de Zela",
+    "shortName": "Francisco de Zela",
+    "aliases": [
+      "Francisco de Zela"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Collique/",
+      "retrievedAt": "2026-07-25T06:09:20.828Z"
+    }
+  },
+  {
+    "id": "metropolitano-torre-blanca",
+    "name": "Torre Blanca",
+    "shortName": "Torre Blanca",
+    "aliases": [
+      "Torre Blanca"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/TorreBlanca/",
+      "retrievedAt": "2026-07-25T06:09:21.701Z"
+    }
+  },
+  {
+    "id": "metropolitano-nisperos",
+    "name": "Nísperos",
+    "shortName": "Nísperos",
+    "aliases": [
+      "Nísperos"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/AntunezDeMayolo/",
+      "retrievedAt": "2026-07-25T06:09:22.607Z"
+    }
+  },
+  {
+    "id": "metropolitano-los-pinos",
+    "name": "Los Pinos",
+    "shortName": "Los Pinos",
+    "aliases": [
+      "Los Pinos"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Bertello/",
+      "retrievedAt": "2026-07-25T06:09:25.220Z"
+    }
+  },
+  {
+    "id": "metropolitano-santa-rosa",
+    "name": "Santa Rosa",
+    "shortName": "Santa Rosa",
+    "aliases": [
+      "Santa Rosa"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Izaguirre/",
+      "retrievedAt": "2026-07-25T06:09:26.039Z"
+    }
+  },
+  {
+    "id": "metropolitano-calle-5",
+    "name": "Calle 5",
+    "shortName": "Calle 5",
+    "aliases": [
+      "Calle 5"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LaEnsenada/",
+      "retrievedAt": "2026-07-25T06:09:26.859Z"
+    }
+  },
+  {
+    "id": "metropolitano-avenida-c",
+    "name": "Avenida C",
+    "shortName": "Avenida C",
+    "aliases": [
+      "Avenida C"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LosAlisos/",
+      "retrievedAt": "2026-07-25T06:09:27.678Z"
+    }
+  },
+  {
+    "id": "metropolitano-calle-2",
+    "name": "Calle 2",
+    "shortName": "Calle 2",
+    "aliases": [
+      "Calle 2"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LosOlivos/",
+      "retrievedAt": "2026-07-25T06:09:28.484Z"
+    }
+  },
+  {
+    "id": "metropolitano-canta",
+    "name": "Canta",
+    "shortName": "Canta",
+    "aliases": [
+      "Canta"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LosOlivos/",
+      "retrievedAt": "2026-07-25T06:09:28.484Z"
+    }
+  },
+  {
+    "id": "metropolitano-paramonga",
+    "name": "Paramonga",
+    "shortName": "Paramonga",
+    "aliases": [
+      "Paramonga"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Naranjal/",
+      "retrievedAt": "2026-07-25T06:09:31.227Z"
+    }
+  },
+  {
+    "id": "metropolitano-4-de-noviembre",
+    "name": "4 de Noviembre",
+    "shortName": "4 de Noviembre",
+    "aliases": [
+      "4 de Noviembre"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Payet/",
+      "retrievedAt": "2026-07-25T06:09:32.109Z"
+    }
+  },
+  {
+    "id": "metropolitano-tottus",
+    "name": "Tottus",
+    "shortName": "Tottus",
+    "aliases": [
+      "Tottus"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/PuentePiedra/",
+      "retrievedAt": "2026-07-25T06:09:32.914Z"
+    }
+  },
+  {
+    "id": "metropolitano-mascaypacha",
+    "name": "Mascaypacha",
+    "shortName": "Mascaypacha",
+    "aliases": [
+      "Mascaypacha"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Tahuantinsuyo/",
+      "retrievedAt": "2026-07-25T06:09:35.329Z"
+    }
+  },
+  {
+    "id": "metropolitano-panamericana",
+    "name": "Panamericana",
+    "shortName": "Panamericana",
+    "aliases": [
+      "Panamericana"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/America/",
+      "retrievedAt": "2026-07-25T06:09:36.130Z"
+    }
+  },
+  {
+    "id": "metropolitano-paradero-e",
+    "name": "Paradero E",
+    "shortName": "Paradero E",
+    "aliases": [
+      "Paradero E"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/America/",
+      "retrievedAt": "2026-07-25T06:09:36.130Z"
+    }
+  },
+  {
+    "id": "metropolitano-isla-espanola",
+    "name": "Isla Española",
+    "shortName": "Isla Española",
+    "aliases": [
+      "Isla Española"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/CedrosDeVilla/",
+      "retrievedAt": "2026-07-25T06:09:36.938Z"
+    }
+  },
+  {
+    "id": "metropolitano-peycar",
+    "name": "Peycar",
+    "shortName": "Peycar",
+    "aliases": [
+      "Peycar"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-villasol",
+    "name": "Villasol",
+    "shortName": "Villasol",
+    "aliases": [
+      "Villasol"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-yanbal",
+    "name": "Yanbal",
+    "shortName": "Yanbal",
+    "aliases": [
+      "Yanbal"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-plaza-vea",
+    "name": "Plaza Vea",
+    "shortName": "Plaza Vea",
+    "aliases": [
+      "Plaza Vea"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-el-alamo",
+    "name": "El Álamo",
+    "shortName": "El Álamo",
+    "aliases": [
+      "El Álamo"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-botica",
+    "name": "Botica",
+    "shortName": "Botica",
+    "aliases": [
+      "Botica"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-el-pinar",
+    "name": "El Pinar",
+    "shortName": "El Pinar",
+    "aliases": [
+      "El Pinar"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-kiosko",
+    "name": "Kiosko",
+    "shortName": "Kiosko",
+    "aliases": [
+      "Kiosko"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-alameda-el-pinar",
+    "name": "Alameda El Pinar",
+    "shortName": "Alameda El Pinar",
+    "aliases": [
+      "Alameda El Pinar"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-oficina",
+    "name": "Oficina",
+    "shortName": "Oficina",
+    "aliases": [
+      "Oficina"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-san-felipe",
+    "name": "San Felipe",
+    "shortName": "San Felipe",
+    "aliases": [
+      "San Felipe"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-remanso",
+    "name": "Remanso",
+    "shortName": "Remanso",
+    "aliases": [
+      "Remanso"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-segunda-de-pro",
+    "name": "Segunda de Pro",
+    "shortName": "Segunda de Pro",
+    "aliases": [
+      "Segunda de Pro"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-la-amistad",
+    "name": "La Amistad",
+    "shortName": "La Amistad",
+    "aliases": [
+      "La Amistad"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-comisaria",
+    "name": "Comisaría",
+    "shortName": "Comisaría",
+    "aliases": [
+      "Comisaría"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LaEnsenada/Expreso.php",
+      "retrievedAt": "2026-07-25T06:10:07.707Z"
+    }
+  },
+  {
+    "id": "metropolitano-paradero-u",
+    "name": "Paradero U",
+    "shortName": "Paradero U",
+    "aliases": [
+      "Paradero U"
+    ],
+    "type": "stop",
+    "parentStopId": null,
+    "location": null,
+    "accessibility": {
+      "wheelchair": "unknown"
+    },
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/SantoDomingo/",
+      "retrievedAt": "2026-07-25T06:10:14.306Z"
+    }
+  }
+]

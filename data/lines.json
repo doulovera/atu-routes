@@ -1,0 +1,20 @@
+[
+  {
+    "id": "metropolitano-trunk",
+    "systemId": "metropolitano",
+    "name": "Corredor troncal",
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/",
+      "retrievedAt": "2026-07-25T06:10:19.197Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder",
+    "systemId": "metropolitano",
+    "name": "Servicios alimentadores",
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/",
+      "retrievedAt": "2026-07-25T06:10:19.197Z"
+    }
+  }
+]

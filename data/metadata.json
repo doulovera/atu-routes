@@ -1,0 +1,51 @@
+{
+  "version": "2026-07-25",
+  "lastRetrievedAt": "2026-07-25T06:10:19.197Z",
+  "completeness": "partial",
+  "source": "https://portal.atu.gob.pe/QR/",
+  "scope": {
+    "systemIds": [
+      "metropolitano"
+    ],
+    "includes": [
+      "trunk-services",
+      "feeder-services",
+      "trunk-stops",
+      "feeder-stops",
+      "ordered-stops",
+      "directional-schedules"
+    ],
+    "excludes": []
+  },
+  "coverage": {
+    "inventoryStatus": "complete",
+    "pages": {
+      "discovered": 110,
+      "fetched": 110,
+      "explicitlyExcluded": 0
+    },
+    "images": {
+      "referenced": 122,
+      "saved": 115,
+      "unavailable": 0,
+      "deduplicated": 7
+    },
+    "records": {
+      "systems": 1,
+      "lines": 2,
+      "services": 45,
+      "stops": 81
+    },
+    "includesTrunk": true,
+    "includesFeeders": true,
+    "limitations": [
+      "21 directions carry no schedules.",
+      "41 directions use endpoint-only derivation.",
+      "81 stops have no location."
+    ]
+  },
+  "review": {
+    "status": "candidate",
+    "reviewedAt": null
+  }
+}

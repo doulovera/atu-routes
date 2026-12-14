@@ -1,0 +1,3070 @@
+[
+  {
+    "id": "metropolitano-expreso-11",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 11",
+    "aliases": [
+      "EXPRESO 11"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-11-los-incas-to-central",
+        "originStopId": "metropolitano-los-incas",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-los-incas",
+          "metropolitano-andres-belaunde",
+          "metropolitano-22-de-agosto",
+          "metropolitano-las-vegas",
+          "metropolitano-universidad",
+          "metropolitano-pacifico",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:00",
+            "endTime": "10:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-11-central-to-los-incas",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-los-incas",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-naranjal",
+          "metropolitano-universidad",
+          "metropolitano-las-vegas",
+          "metropolitano-22-de-agosto",
+          "metropolitano-andres-belaunde",
+          "metropolitano-los-incas"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:45",
+            "endTime": "10:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/EX11-NS.php",
+      "retrievedAt": "2026-07-25T06:09:51.338Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-13",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 13",
+    "aliases": [
+      "EXPRESO 13"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-13-chimpu-ocllo-to-central",
+        "originStopId": "metropolitano-chimpu-ocllo",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-chimpu-ocllo",
+          "metropolitano-andres-belaunde",
+          "metropolitano-uni",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-expreso-13-central-to-chimpu-ocllo",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-chimpu-ocllo",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-los-incas",
+          "metropolitano-chimpu-ocllo"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/EX13-NS.php",
+      "retrievedAt": "2026-07-25T06:09:51.796Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-9",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 9",
+    "aliases": [
+      "EXPRESO 9"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-9-plaza-de-flores-to-uni",
+        "originStopId": "metropolitano-plaza-de-flores",
+        "destinationStopId": "metropolitano-uni",
+        "stopIds": [
+          "metropolitano-plaza-de-flores",
+          "metropolitano-benavides",
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-espana",
+          "metropolitano-central",
+          "metropolitano-caqueta",
+          "metropolitano-uni"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:30",
+            "endTime": "09:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-9-uni-to-benavides",
+        "originStopId": "metropolitano-uni",
+        "destinationStopId": "metropolitano-benavides",
+        "stopIds": [
+          "metropolitano-uni",
+          "metropolitano-caqueta",
+          "metropolitano-canada",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos",
+          "metropolitano-benavides"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:30",
+            "endTime": "09:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/EX9-NS.php",
+      "retrievedAt": "2026-07-25T06:09:52.389Z"
+    }
+  },
+  {
+    "id": "metropolitano-lechucero",
+    "lineId": "metropolitano-trunk",
+    "name": "LECHUCERO",
+    "aliases": [
+      "LECHUCERO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-lechucero-naranjal-to-matellini",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-matellini",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-tomas-valle",
+          "metropolitano-uni",
+          "metropolitano-ramon-castilla",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-canada",
+          "metropolitano-ricardo-palma",
+          "metropolitano-balta",
+          "metropolitano-matellini"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-lechucero-matellini-to-naranjal",
+        "originStopId": "metropolitano-matellini",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-matellini",
+          "metropolitano-balta",
+          "metropolitano-ricardo-palma",
+          "metropolitano-canada",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-ramon-castilla",
+          "metropolitano-uni",
+          "metropolitano-tomas-valle",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/Lechucero.php",
+      "retrievedAt": "2026-07-25T06:09:52.892Z"
+    }
+  },
+  {
+    "id": "metropolitano-regular-a",
+    "lineId": "metropolitano-trunk",
+    "name": "REGULAR A",
+    "aliases": [
+      "REGULAR A"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-regular-a-naranjal-to-central",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-izaguirre",
+          "metropolitano-pacifico",
+          "metropolitano-independencia",
+          "metropolitano-los-jazmines",
+          "metropolitano-tomas-valle",
+          "metropolitano-el-milagro",
+          "metropolitano-honorio-delgado",
+          "metropolitano-uni",
+          "metropolitano-parque-del-trabajo",
+          "metropolitano-caqueta",
+          "metropolitano-ramon-castilla",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-colmena",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:00"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-regular-a-central-to-naranjal",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-colmena",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-ramon-castilla",
+          "metropolitano-caqueta",
+          "metropolitano-parque-del-trabajo",
+          "metropolitano-uni",
+          "metropolitano-honorio-delgado",
+          "metropolitano-el-milagro",
+          "metropolitano-tomas-valle",
+          "metropolitano-los-jazmines",
+          "metropolitano-independencia",
+          "metropolitano-pacifico",
+          "metropolitano-izaguirre",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:35",
+            "endTime": "23:00"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:35",
+            "endTime": "22:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularA.php",
+      "retrievedAt": "2026-07-25T06:09:53.469Z"
+    }
+  },
+  {
+    "id": "metropolitano-regular-b",
+    "lineId": "metropolitano-trunk",
+    "name": "REGULAR B",
+    "aliases": [
+      "REGULAR B"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-regular-b-chimpu-ocllo-to-central",
+        "originStopId": "metropolitano-chimpu-ocllo",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-chimpu-ocllo",
+          "metropolitano-los-incas",
+          "metropolitano-andres-belaunde",
+          "metropolitano-22-de-agosto",
+          "metropolitano-las-vegas",
+          "metropolitano-universidad",
+          "metropolitano-naranjal",
+          "metropolitano-izaguirre",
+          "metropolitano-pacifico",
+          "metropolitano-independencia",
+          "metropolitano-los-jazmines",
+          "metropolitano-tomas-valle",
+          "metropolitano-el-milagro",
+          "metropolitano-honorio-delgado",
+          "metropolitano-uni",
+          "metropolitano-parque-del-trabajo",
+          "metropolitano-caqueta",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-quilca",
+          "metropolitano-espana",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-regular-b-central-to-chimpu-ocllo",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-chimpu-ocllo",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-espana",
+          "metropolitano-quilca",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-caqueta",
+          "metropolitano-parque-del-trabajo",
+          "metropolitano-uni",
+          "metropolitano-honorio-delgado",
+          "metropolitano-el-milagro",
+          "metropolitano-tomas-valle",
+          "metropolitano-los-jazmines",
+          "metropolitano-independencia",
+          "metropolitano-pacifico",
+          "metropolitano-izaguirre",
+          "metropolitano-naranjal",
+          "metropolitano-universidad",
+          "metropolitano-las-vegas",
+          "metropolitano-22-de-agosto",
+          "metropolitano-andres-belaunde",
+          "metropolitano-los-incas",
+          "metropolitano-chimpu-ocllo"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularB.php",
+      "retrievedAt": "2026-07-25T06:09:53.744Z"
+    }
+  },
+  {
+    "id": "metropolitano-regular-c",
+    "lineId": "metropolitano-trunk",
+    "name": "REGULAR C",
+    "aliases": [
+      "REGULAR C"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-regular-c-ramon-castilla-to-matellini",
+        "originStopId": "metropolitano-ramon-castilla",
+        "destinationStopId": "metropolitano-matellini",
+        "stopIds": [
+          "metropolitano-ramon-castilla",
+          "metropolitano-tacna",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-colmena",
+          "metropolitano-central",
+          "metropolitano-estadio-nacional",
+          "metropolitano-mexico",
+          "metropolitano-canada",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-comunidad-andina-aramburu",
+          "metropolitano-domingo-orue",
+          "metropolitano-angamos",
+          "metropolitano-ricardo-palma",
+          "metropolitano-benavides",
+          "metropolitano-28-de-julio",
+          "metropolitano-plaza-de-flores",
+          "metropolitano-balta",
+          "metropolitano-bulevar",
+          "metropolitano-estadio-union",
+          "metropolitano-escuela-militar",
+          "metropolitano-fernando-teran",
+          "metropolitano-rosario-de-villa",
+          "metropolitano-matellini"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:00"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-regular-c-matellini-to-ramon-castilla",
+        "originStopId": "metropolitano-matellini",
+        "destinationStopId": "metropolitano-ramon-castilla",
+        "stopIds": [
+          "metropolitano-matellini",
+          "metropolitano-rosario-de-villa",
+          "metropolitano-fernando-teran",
+          "metropolitano-escuela-militar",
+          "metropolitano-estadio-union",
+          "metropolitano-bulevar",
+          "metropolitano-balta",
+          "metropolitano-plaza-de-flores",
+          "metropolitano-28-de-julio",
+          "metropolitano-benavides",
+          "metropolitano-ricardo-palma",
+          "metropolitano-angamos",
+          "metropolitano-domingo-orue",
+          "metropolitano-comunidad-andina-aramburu",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-canada",
+          "metropolitano-mexico",
+          "metropolitano-estadio-nacional",
+          "metropolitano-central",
+          "metropolitano-colmena",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-tacna",
+          "metropolitano-ramon-castilla"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:00"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularC.php",
+      "retrievedAt": "2026-07-25T06:09:54.016Z"
+    }
+  },
+  {
+    "id": "metropolitano-regular-d",
+    "lineId": "metropolitano-trunk",
+    "name": "REGULAR D",
+    "aliases": [
+      "REGULAR D"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-regular-d-naranjal-to-central",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-izaguirre",
+          "metropolitano-pacifico",
+          "metropolitano-independencia",
+          "metropolitano-los-jazmines",
+          "metropolitano-tomas-valle",
+          "metropolitano-el-milagro",
+          "metropolitano-honorio-delgado",
+          "metropolitano-uni",
+          "metropolitano-parque-del-trabajo",
+          "metropolitano-caqueta",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-quilca",
+          "metropolitano-espana",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:00",
+            "endTime": "10:30"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-regular-d-central-to-naranjal",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-espana",
+          "metropolitano-quilca",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-caqueta",
+          "metropolitano-parque-del-trabajo",
+          "metropolitano-uni",
+          "metropolitano-honorio-delgado",
+          "metropolitano-el-milagro",
+          "metropolitano-tomas-valle",
+          "metropolitano-los-jazmines",
+          "metropolitano-independencia",
+          "metropolitano-pacifico",
+          "metropolitano-izaguirre",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:35",
+            "endTime": "11:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/RegularD.php",
+      "retrievedAt": "2026-07-25T06:09:54.290Z"
+    }
+  },
+  {
+    "id": "metropolitano-super-expreso",
+    "lineId": "metropolitano-trunk",
+    "name": "SÚPER EXPRESO",
+    "aliases": [
+      "SÚPER EXPRESO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-super-expreso-naranjal-to-28-de-julio",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-28-de-julio",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-comunidad-andina-aramburu",
+          "metropolitano-angamos",
+          "metropolitano-benavides",
+          "metropolitano-28-de-julio"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:30",
+            "endTime": "09:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "06:00",
+            "endTime": "09:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-super-expreso-aramburu-to-naranjal",
+        "originStopId": "metropolitano-aramburu",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-aramburu",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "17:00",
+            "endTime": "21:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-super-expreso-comunidad-andina-aramburu-to-naranjal",
+        "originStopId": "metropolitano-comunidad-andina-aramburu",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-comunidad-andina-aramburu",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/SX-M.php",
+      "retrievedAt": "2026-07-25T06:09:54.837Z"
+    }
+  },
+  {
+    "id": "metropolitano-super-expreso-norte",
+    "lineId": "metropolitano-trunk",
+    "name": "SÚPER EXPRESO NORTE",
+    "aliases": [
+      "SÚPER EXPRESO NORTE"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-super-expreso-norte-22-de-agosto-to-central",
+        "originStopId": "metropolitano-22-de-agosto",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-22-de-agosto",
+          "metropolitano-las-vegas",
+          "metropolitano-universidad",
+          "metropolitano-naranjal",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-quilca",
+          "metropolitano-espana",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "06:00",
+            "endTime": "08:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-super-expreso-norte-naranjal-to-central",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-quilca",
+          "metropolitano-espana",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-super-expreso-norte-central-to-naranjal",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-espana",
+          "metropolitano-quilca",
+          "metropolitano-dos-de-mayo",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/SXN-NS-M.php",
+      "retrievedAt": "2026-07-25T06:09:55.293Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-1",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 1",
+    "aliases": [
+      "EXPRESO 1"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-1-central-to-matellini",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-matellini",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-estadio-nacional",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos",
+          "metropolitano-28-de-julio",
+          "metropolitano-balta",
+          "metropolitano-estadio-union",
+          "metropolitano-fernando-teran",
+          "metropolitano-matellini"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-expreso-1-matellini-to-central",
+        "originStopId": "metropolitano-matellini",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-matellini",
+          "metropolitano-fernando-teran",
+          "metropolitano-estadio-union",
+          "metropolitano-balta",
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-estadio-nacional",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X1-M.php",
+      "retrievedAt": "2026-07-25T06:09:55.901Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-10",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 10",
+    "aliases": [
+      "EXPRESO 10"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-10-naranjal-to-central",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-caqueta",
+          "metropolitano-ramon-castilla",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-colmena",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "06:00",
+            "endTime": "09:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-10-central-to-naranjal",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-colmena",
+          "metropolitano-jiron-de-la-union",
+          "metropolitano-ramon-castilla",
+          "metropolitano-caqueta",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X10.php",
+      "retrievedAt": "2026-07-25T06:09:56.374Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-12",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 12",
+    "aliases": [
+      "EXPRESO 12"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-12-central-to-benavides",
+        "originStopId": "metropolitano-central",
+        "destinationStopId": "metropolitano-benavides",
+        "stopIds": [
+          "metropolitano-central",
+          "metropolitano-estadio-nacional",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos",
+          "metropolitano-benavides"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:45",
+            "endTime": "10:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-12-benavides-to-central",
+        "originStopId": "metropolitano-benavides",
+        "destinationStopId": "metropolitano-central",
+        "stopIds": [
+          "metropolitano-benavides",
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-estadio-nacional",
+          "metropolitano-central"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X12.php",
+      "retrievedAt": "2026-07-25T06:09:56.827Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-2",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 2",
+    "aliases": [
+      "EXPRESO 2"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-2-naranjal-to-28-de-julio",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-28-de-julio",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-canada",
+          "metropolitano-javier-prado",
+          "metropolitano-ricardo-palma",
+          "metropolitano-28-de-julio"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:00",
+            "endTime": "09:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "06:00",
+            "endTime": "09:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-2-ricardo-palma-to-naranjal",
+        "originStopId": "metropolitano-ricardo-palma",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-ricardo-palma",
+          "metropolitano-javier-prado",
+          "metropolitano-canada",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "17:00",
+            "endTime": "21:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "12:30",
+            "endTime": "15:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X2-NS-M.php",
+      "retrievedAt": "2026-07-25T06:09:57.289Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-3",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 3",
+    "aliases": [
+      "EXPRESO 3"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-3-benavides-to-naranjal",
+        "originStopId": "metropolitano-benavides",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-benavides",
+          "metropolitano-angamos",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "17:00",
+            "endTime": "21:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "12:30",
+            "endTime": "15:30"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-3-naranjal-to-28-de-julio",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-28-de-julio",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-angamos",
+          "metropolitano-benavides",
+          "metropolitano-28-de-julio"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:30",
+            "endTime": "09:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "06:00",
+            "endTime": "09:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X3-N.php",
+      "retrievedAt": "2026-07-25T06:09:57.808Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-5",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 5",
+    "aliases": [
+      "EXPRESO 5"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-5-naranjal-to-plaza-de-flores",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-plaza-de-flores",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-izaguirre",
+          "metropolitano-tomas-valle",
+          "metropolitano-uni",
+          "metropolitano-caqueta",
+          "metropolitano-espana",
+          "metropolitano-central",
+          "metropolitano-canada",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos",
+          "metropolitano-ricardo-palma",
+          "metropolitano-plaza-de-flores"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "09:00",
+            "endTime": "17:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "05:15",
+            "endTime": "20:20"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-5-plaza-de-flores-to-naranjal",
+        "originStopId": "metropolitano-plaza-de-flores",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-plaza-de-flores",
+          "metropolitano-ricardo-palma",
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-canada",
+          "metropolitano-central",
+          "metropolitano-espana",
+          "metropolitano-caqueta",
+          "metropolitano-uni",
+          "metropolitano-tomas-valle",
+          "metropolitano-izaguirre",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "09:00",
+            "endTime": "17:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "05:15",
+            "endTime": "20:20"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X5.php",
+      "retrievedAt": "2026-07-25T06:09:58.265Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-6",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 6",
+    "aliases": [
+      "EXPRESO 6"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-6-izaguirre-to-benavides",
+        "originStopId": "metropolitano-izaguirre",
+        "destinationStopId": "metropolitano-benavides",
+        "stopIds": [
+          "metropolitano-izaguirre",
+          "metropolitano-independencia",
+          "metropolitano-central",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos",
+          "metropolitano-benavides"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:30",
+            "endTime": "10:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-6-benavides-to-izaguirre",
+        "originStopId": "metropolitano-benavides",
+        "destinationStopId": "metropolitano-izaguirre",
+        "stopIds": [
+          "metropolitano-benavides",
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-central",
+          "metropolitano-independencia",
+          "metropolitano-izaguirre"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X6.php",
+      "retrievedAt": "2026-07-25T06:09:58.793Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-7",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 7",
+    "aliases": [
+      "EXPRESO 7"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-7-tomas-valle-to-angamos",
+        "originStopId": "metropolitano-tomas-valle",
+        "destinationStopId": "metropolitano-angamos",
+        "stopIds": [
+          "metropolitano-tomas-valle",
+          "metropolitano-central",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:30",
+            "endTime": "09:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-7-angamos-to-tomas-valle",
+        "originStopId": "metropolitano-angamos",
+        "destinationStopId": "metropolitano-tomas-valle",
+        "stopIds": [
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-central",
+          "metropolitano-tomas-valle"
+        ],
+        "derivation": "diagram",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X7.php",
+      "retrievedAt": "2026-07-25T06:09:59.246Z"
+    }
+  },
+  {
+    "id": "metropolitano-expreso-8",
+    "lineId": "metropolitano-trunk",
+    "name": "EXPRESO 8",
+    "aliases": [
+      "EXPRESO 8"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-expreso-8-izaguirre-to-plaza-de-flores",
+        "originStopId": "metropolitano-izaguirre",
+        "destinationStopId": "metropolitano-plaza-de-flores",
+        "stopIds": [
+          "metropolitano-izaguirre",
+          "metropolitano-independencia",
+          "metropolitano-tomas-valle",
+          "metropolitano-uni",
+          "metropolitano-javier-prado",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-angamos",
+          "metropolitano-benavides",
+          "metropolitano-plaza-de-flores"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "17:00",
+            "endTime": "20:20"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-expreso-8-plaza-de-flores-to-izaguirre",
+        "originStopId": "metropolitano-plaza-de-flores",
+        "destinationStopId": "metropolitano-izaguirre",
+        "stopIds": [
+          "metropolitano-plaza-de-flores",
+          "metropolitano-benavides",
+          "metropolitano-angamos",
+          "metropolitano-canaval-y-moreyra",
+          "metropolitano-javier-prado",
+          "metropolitano-uni",
+          "metropolitano-tomas-valle",
+          "metropolitano-independencia",
+          "metropolitano-izaguirre"
+        ],
+        "derivation": "diagram",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "17:00",
+            "endTime": "21:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Metropolitano/Servicios/X8.php",
+      "retrievedAt": "2026-07-25T06:09:59.697Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-san-juan-de-dios",
+    "lineId": "metropolitano-feeder",
+    "name": "SAN JUAN DE DIOS",
+    "aliases": [
+      "SAN JUAN DE DIOS"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-san-juan-de-dios-chimpu-ocllo-to-polos",
+        "originStopId": "metropolitano-chimpu-ocllo",
+        "destinationStopId": "metropolitano-polos",
+        "stopIds": [
+          "metropolitano-chimpu-ocllo",
+          "metropolitano-polos"
+        ],
+        "derivation": "editorial",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-feeder-san-juan-de-dios-polos-to-chimpu-ocllo",
+        "originStopId": "metropolitano-polos",
+        "destinationStopId": "metropolitano-chimpu-ocllo",
+        "stopIds": [
+          "metropolitano-polos",
+          "metropolitano-chimpu-ocllo"
+        ],
+        "derivation": "editorial",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresChimpuOcllo/SanJuanDeDios/",
+      "retrievedAt": "2026-07-25T06:09:17.684Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-universitaria-an-11",
+    "lineId": "metropolitano-feeder",
+    "name": "UNIVERSITARIA (AN-11)",
+    "aliases": [
+      "UNIVERSITARIA"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-universitaria-an-11-chimpu-ocllo-to-paradero-periurbana",
+        "originStopId": "metropolitano-chimpu-ocllo",
+        "destinationStopId": "metropolitano-paradero-periurbana",
+        "stopIds": [
+          "metropolitano-chimpu-ocllo",
+          "metropolitano-paradero-periurbana"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-universitaria-an-11-paradero-periurbana-to-chimpu-ocllo",
+        "originStopId": "metropolitano-paradero-periurbana",
+        "destinationStopId": "metropolitano-chimpu-ocllo",
+        "stopIds": [
+          "metropolitano-paradero-periurbana",
+          "metropolitano-chimpu-ocllo"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresChimpuOcllo/Universitaria/",
+      "retrievedAt": "2026-07-25T06:09:19.017Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-carabayllo-an-09",
+    "lineId": "metropolitano-feeder",
+    "name": "CARABAYLLO (AN-09)",
+    "aliases": [
+      "CARABAYLLO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-carabayllo-an-09-chimpu-ocllo-to-paradero-tokio",
+        "originStopId": "metropolitano-chimpu-ocllo",
+        "destinationStopId": "metropolitano-paradero-tokio",
+        "stopIds": [
+          "metropolitano-chimpu-ocllo",
+          "metropolitano-paradero-tokio"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-carabayllo-an-09-paradero-tokio-to-chimpu-ocllo",
+        "originStopId": "metropolitano-paradero-tokio",
+        "destinationStopId": "metropolitano-chimpu-ocllo",
+        "stopIds": [
+          "metropolitano-paradero-tokio",
+          "metropolitano-chimpu-ocllo"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Carabayllo/",
+      "retrievedAt": "2026-07-25T06:09:19.933Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-collique-an-04",
+    "lineId": "metropolitano-feeder",
+    "name": "COLLIQUE (AN-04)",
+    "aliases": [
+      "COLLIQUE"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-collique-an-04-los-incas-to-paradero-rio-seco",
+        "originStopId": "metropolitano-los-incas",
+        "destinationStopId": "metropolitano-paradero-rio-seco",
+        "stopIds": [
+          "metropolitano-los-incas",
+          "metropolitano-paradero-rio-seco"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-collique-an-04-paradero-rio-seco-to-los-incas",
+        "originStopId": "metropolitano-paradero-rio-seco",
+        "destinationStopId": "metropolitano-los-incas",
+        "stopIds": [
+          "metropolitano-paradero-rio-seco",
+          "metropolitano-los-incas"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-collique-an-04-naranjal-to-francisco-de-zela",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-francisco-de-zela",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-francisco-de-zela"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "09:00",
+            "endTime": "17:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "06:00",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "06:00",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-collique-an-04-francisco-de-zela-to-naranjal",
+        "originStopId": "metropolitano-francisco-de-zela",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-francisco-de-zela",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "09:00",
+            "endTime": "17:00"
+          },
+          {
+            "days": [
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/Collique/",
+      "retrievedAt": "2026-07-25T06:09:20.828Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-torre-blanca",
+    "lineId": "metropolitano-feeder",
+    "name": "TORRE BLANCA",
+    "aliases": [
+      "TORRE BLANCA"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-torre-blanca-chimpu-ocllo-to-torre-blanca",
+        "originStopId": "metropolitano-chimpu-ocllo",
+        "destinationStopId": "metropolitano-torre-blanca",
+        "stopIds": [
+          "metropolitano-chimpu-ocllo",
+          "metropolitano-torre-blanca"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:45",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:45",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-torre-blanca-torre-blanca-to-chimpu-ocllo",
+        "originStopId": "metropolitano-torre-blanca",
+        "destinationStopId": "metropolitano-chimpu-ocllo",
+        "stopIds": [
+          "metropolitano-torre-blanca",
+          "metropolitano-chimpu-ocllo"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresLosIncas/TorreBlanca/",
+      "retrievedAt": "2026-07-25T06:09:21.701Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-antunez-de-mayolo-an-17",
+    "lineId": "metropolitano-feeder",
+    "name": "ANTÚNEZ DE MAYOLO (AN-17)",
+    "aliases": [
+      "ANTÚNEZ DE MAYOLO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-antunez-de-mayolo-an-17-naranjal-to-nisperos",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-nisperos",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-nisperos"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-antunez-de-mayolo-an-17-nisperos-to-naranjal",
+        "originStopId": "metropolitano-nisperos",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-nisperos",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/AntunezDeMayolo/",
+      "retrievedAt": "2026-07-25T06:09:22.607Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-belaunde-an-07",
+    "lineId": "metropolitano-feeder",
+    "name": "BELAUNDE (AN-07)",
+    "aliases": [
+      "BELAUNDE"
+    ],
+    "directions": [],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Belaunde/",
+      "retrievedAt": "2026-07-25T06:09:23.416Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-bertello-an-14",
+    "lineId": "metropolitano-feeder",
+    "name": "BERTELLO (AN-14)",
+    "aliases": [
+      "BERTELLO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-bertello-an-14-naranjal-to-los-pinos",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-los-pinos",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-los-pinos"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-bertello-an-14-los-pinos-to-naranjal",
+        "originStopId": "metropolitano-los-pinos",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-los-pinos",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Bertello/",
+      "retrievedAt": "2026-07-25T06:09:25.220Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-izaguirre-an-18",
+    "lineId": "metropolitano-feeder",
+    "name": "IZAGUIRRE (AN-18)",
+    "aliases": [
+      "IZAGUIRRE"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-izaguirre-an-18-naranjal-to-santa-rosa",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-santa-rosa",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-santa-rosa"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-izaguirre-an-18-santa-rosa-to-naranjal",
+        "originStopId": "metropolitano-santa-rosa",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-santa-rosa",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Izaguirre/",
+      "retrievedAt": "2026-07-25T06:09:26.039Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-laensenada",
+    "lineId": "metropolitano-feeder",
+    "name": "LaEnsenada",
+    "aliases": [
+      "LaEnsenada"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-laensenada-naranjal-to-calle-5",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-calle-5",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-calle-5"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:45",
+            "endTime": "08:15"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-laensenada-calle-5-to-naranjal",
+        "originStopId": "metropolitano-calle-5",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-calle-5",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "09:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LaEnsenada/",
+      "retrievedAt": "2026-07-25T06:09:26.859Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-los-alisos-an-15",
+    "lineId": "metropolitano-feeder",
+    "name": "LOS ALISOS (AN-15)",
+    "aliases": [
+      "LOS ALISOS"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-los-alisos-an-15-naranjal-to-avenida-c",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-avenida-c",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-avenida-c"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-los-alisos-an-15-avenida-c-to-naranjal",
+        "originStopId": "metropolitano-avenida-c",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-avenida-c",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LosAlisos/",
+      "retrievedAt": "2026-07-25T06:09:27.678Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-los-olivos-an-16",
+    "lineId": "metropolitano-feeder",
+    "name": "LOS OLIVOS (AN-16)",
+    "aliases": [
+      "LOS OLIVOS"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-los-olivos-an-16-naranjal-to-calle-2",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-calle-2",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-calle-2"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-los-olivos-an-16-canta-to-naranjal",
+        "originStopId": "metropolitano-canta",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-canta",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LosOlivos/",
+      "retrievedAt": "2026-07-25T06:09:28.484Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-milagros-de-jesus-an-08",
+    "lineId": "metropolitano-feeder",
+    "name": "MILAGROS DE JESÚS (AN-08)",
+    "aliases": [
+      "MILAGROS DE JESÚS"
+    ],
+    "directions": [],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/MilagroDeJesus/",
+      "retrievedAt": "2026-07-25T06:09:29.302Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-naranjal",
+    "lineId": "metropolitano-feeder",
+    "name": "NARANJAL",
+    "aliases": [
+      "NARANJAL"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-naranjal-naranjal-to-paramonga",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-paramonga",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-paramonga"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-naranjal-paramonga-to-naranjal",
+        "originStopId": "metropolitano-paramonga",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-paramonga",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Naranjal/",
+      "retrievedAt": "2026-07-25T06:09:31.227Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-payet-an-05",
+    "lineId": "metropolitano-feeder",
+    "name": "PAYET (AN-05)",
+    "aliases": [
+      "PAYET"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-payet-an-05-naranjal-to-4-de-noviembre",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-4-de-noviembre",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-4-de-noviembre"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-payet-an-05-4-de-noviembre-to-naranjal",
+        "originStopId": "metropolitano-4-de-noviembre",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-4-de-noviembre",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Payet/",
+      "retrievedAt": "2026-07-25T06:09:32.109Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-puente-piedra-an-12",
+    "lineId": "metropolitano-feeder",
+    "name": "PUENTE PIEDRA (AN-12)",
+    "aliases": [
+      "PUENTE PIEDRA"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-puente-piedra-an-12-naranjal-to-tottus",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-tottus",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-tottus"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "06:00",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:45",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-puente-piedra-an-12-tottus-to-naranjal",
+        "originStopId": "metropolitano-tottus",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-tottus",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/PuentePiedra/",
+      "retrievedAt": "2026-07-25T06:09:32.914Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-puno-an-06",
+    "lineId": "metropolitano-feeder",
+    "name": "PUNO (AN-06)",
+    "aliases": [
+      "PUNO"
+    ],
+    "directions": [],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Puno/",
+      "retrievedAt": "2026-07-25T06:09:34.142Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-tahuantinsuyo-an-01",
+    "lineId": "metropolitano-feeder",
+    "name": "TAHUANTINSUYO (AN-01)",
+    "aliases": [
+      "TAHUANTINSUYO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-tahuantinsuyo-an-01-naranjal-to-mascaypacha",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-mascaypacha",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-mascaypacha"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-tahuantinsuyo-an-01-mascaypacha-to-naranjal",
+        "originStopId": "metropolitano-mascaypacha",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-mascaypacha",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/Tahuantinsuyo/",
+      "retrievedAt": "2026-07-25T06:09:35.329Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-america-as-07",
+    "lineId": "metropolitano-feeder",
+    "name": "AMÉRICA (AS-07)",
+    "aliases": [
+      "AMÉRICA"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-america-as-07-matellini-to-panamericana",
+        "originStopId": "metropolitano-matellini",
+        "destinationStopId": "metropolitano-panamericana",
+        "stopIds": [
+          "metropolitano-matellini",
+          "metropolitano-panamericana"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-america-as-07-paradero-e-to-matellini",
+        "originStopId": "metropolitano-paradero-e",
+        "destinationStopId": "metropolitano-matellini",
+        "stopIds": [
+          "metropolitano-paradero-e",
+          "metropolitano-matellini"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/America/",
+      "retrievedAt": "2026-07-25T06:09:36.130Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-cedros-de-villa-as-02",
+    "lineId": "metropolitano-feeder",
+    "name": "CEDROS DE VILLA (AS-02)",
+    "aliases": [
+      "CEDROS DE VILLA"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-cedros-de-villa-as-02-matellini-to-isla-espanola",
+        "originStopId": "metropolitano-matellini",
+        "destinationStopId": "metropolitano-isla-espanola",
+        "stopIds": [
+          "metropolitano-matellini",
+          "metropolitano-isla-espanola"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:30",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:30",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-cedros-de-villa-as-02-isla-espanola-to-matellini",
+        "originStopId": "metropolitano-isla-espanola",
+        "destinationStopId": "metropolitano-matellini",
+        "stopIds": [
+          "metropolitano-isla-espanola",
+          "metropolitano-matellini"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/CedrosDeVilla/",
+      "retrievedAt": "2026-07-25T06:09:36.938Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-los-proceres-as-08",
+    "lineId": "metropolitano-feeder",
+    "name": "LOS PRÓCERES (AS-08)",
+    "aliases": [
+      "LOS PRÓCERES"
+    ],
+    "directions": [],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/LosProceres/",
+      "retrievedAt": "2026-07-25T06:09:37.744Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-villa-el-salvador-as-04",
+    "lineId": "metropolitano-feeder",
+    "name": "VILLA EL SALVADOR (AS-04)",
+    "aliases": [
+      "VILLA EL SALVADOR"
+    ],
+    "directions": [],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresSur/VillaElSalvador/",
+      "retrievedAt": "2026-07-25T06:09:38.754Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-trapiche-an-10",
+    "lineId": "metropolitano-feeder",
+    "name": "TRAPICHE (AN-10)",
+    "aliases": [
+      "TRAPICHE"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-trapiche-an-10-pattern-1-universidad-to-peycar",
+        "originStopId": "metropolitano-universidad",
+        "destinationStopId": "metropolitano-peycar",
+        "stopIds": [
+          "metropolitano-universidad",
+          "metropolitano-villasol",
+          "metropolitano-yanbal",
+          "metropolitano-plaza-vea",
+          "metropolitano-el-alamo",
+          "metropolitano-botica",
+          "metropolitano-el-pinar",
+          "metropolitano-kiosko",
+          "metropolitano-los-incas",
+          "metropolitano-alameda-el-pinar",
+          "metropolitano-oficina",
+          "metropolitano-san-felipe",
+          "metropolitano-remanso",
+          "metropolitano-peycar"
+        ],
+        "derivation": "editorial",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-feeder-trapiche-an-10-pattern-2-peycar-to-universidad",
+        "originStopId": "metropolitano-peycar",
+        "destinationStopId": "metropolitano-universidad",
+        "stopIds": [
+          "metropolitano-peycar",
+          "metropolitano-remanso",
+          "metropolitano-san-felipe",
+          "metropolitano-oficina",
+          "metropolitano-alameda-el-pinar",
+          "metropolitano-los-incas",
+          "metropolitano-kiosko",
+          "metropolitano-el-pinar",
+          "metropolitano-botica",
+          "metropolitano-el-alamo",
+          "metropolitano-segunda-de-pro",
+          "metropolitano-la-amistad",
+          "metropolitano-plaza-vea",
+          "metropolitano-yanbal",
+          "metropolitano-villasol",
+          "metropolitano-universidad"
+        ],
+        "derivation": "editorial",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-feeder-trapiche-an-10-pattern-3-universidad-to-el-alamo",
+        "originStopId": "metropolitano-universidad",
+        "destinationStopId": "metropolitano-el-alamo",
+        "stopIds": [
+          "metropolitano-universidad",
+          "metropolitano-villasol",
+          "metropolitano-yanbal",
+          "metropolitano-plaza-vea",
+          "metropolitano-el-alamo"
+        ],
+        "derivation": "editorial",
+        "schedules": []
+      },
+      {
+        "id": "metropolitano-feeder-trapiche-an-10-pattern-4-el-alamo-to-universidad",
+        "originStopId": "metropolitano-el-alamo",
+        "destinationStopId": "metropolitano-universidad",
+        "stopIds": [
+          "metropolitano-el-alamo",
+          "metropolitano-segunda-de-pro",
+          "metropolitano-la-amistad",
+          "metropolitano-plaza-vea",
+          "metropolitano-yanbal",
+          "metropolitano-villasol",
+          "metropolitano-universidad"
+        ],
+        "derivation": "editorial",
+        "schedules": []
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresUniversidad/Trapiche/",
+      "retrievedAt": "2026-07-25T06:09:39.587Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-expreso",
+    "lineId": "metropolitano-feeder",
+    "name": "Expreso",
+    "aliases": [
+      "Expreso"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-expreso-naranjal-to-comisaria",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-comisaria",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-comisaria"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:45",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:45",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-expreso-comisaria-to-naranjal",
+        "originStopId": "metropolitano-comisaria",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-comisaria",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday"
+            ],
+            "startTime": "05:00",
+            "endTime": "11:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LaEnsenada/Expreso.php",
+      "retrievedAt": "2026-07-25T06:10:07.707Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-regular",
+    "lineId": "metropolitano-feeder",
+    "name": "Regular",
+    "aliases": [
+      "Regular"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-regular-naranjal-to-calle-5",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-calle-5",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-calle-5"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:45",
+            "endTime": "08:15"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-regular-calle-5-to-naranjal",
+        "originStopId": "metropolitano-calle-5",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-calle-5",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "09:00"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/LaEnsenada/Regular.php",
+      "retrievedAt": "2026-07-25T06:10:08.210Z"
+    }
+  },
+  {
+    "id": "metropolitano-feeder-santo-domingo-an-10",
+    "lineId": "metropolitano-feeder",
+    "name": "SANTO DOMINGO (AN-10)",
+    "aliases": [
+      "SANTO DOMINGO"
+    ],
+    "directions": [
+      {
+        "id": "metropolitano-feeder-santo-domingo-an-10-naranjal-to-paradero-u",
+        "originStopId": "metropolitano-naranjal",
+        "destinationStopId": "metropolitano-paradero-u",
+        "stopIds": [
+          "metropolitano-naranjal",
+          "metropolitano-paradero-u"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:45",
+            "endTime": "00:00",
+            "endsNextDay": true
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:45",
+            "endTime": "23:00"
+          }
+        ]
+      },
+      {
+        "id": "metropolitano-feeder-santo-domingo-an-10-paradero-u-to-naranjal",
+        "originStopId": "metropolitano-paradero-u",
+        "destinationStopId": "metropolitano-naranjal",
+        "stopIds": [
+          "metropolitano-paradero-u",
+          "metropolitano-naranjal"
+        ],
+        "derivation": "endpoints",
+        "schedules": [
+          {
+            "days": [
+              "monday",
+              "tuesday",
+              "wednesday",
+              "thursday",
+              "friday",
+              "saturday"
+            ],
+            "startTime": "05:00",
+            "endTime": "23:30"
+          },
+          {
+            "days": [
+              "sunday"
+            ],
+            "startTime": "05:00",
+            "endTime": "22:30"
+          }
+        ]
+      }
+    ],
+    "source": {
+      "url": "https://portal.atu.gob.pe/QR/Alimentadores/AlimentadoresNorte/SantoDomingo/",
+      "retrievedAt": "2026-07-25T06:10:14.306Z"
+    }
+  }
+]
